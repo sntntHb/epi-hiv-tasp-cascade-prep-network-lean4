@@ -6,6 +6,7 @@ authors:
     given-names: "Keito"
 date-released: "2026-12-24"
 version: "1.0.0"
+doi: "10.5281/zenodo.25575149"
 license: "MIT"
 repository-code: "https://github.com/sntntHb/epi-hiv-tasp-cascade-prep-network-lean4"
 keywords:

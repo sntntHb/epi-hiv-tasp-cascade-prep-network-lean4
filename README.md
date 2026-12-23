@@ -1,6 +1,6 @@
 # HIV Treatment-as-Prevention (TasP), UNAIDS 95–95–95 Cascade, PrEP Synergy & Core-Group Network Amplification
 
-[![Verify Lean 4](https://github.com/sntntHb/epi-hiv-tasp-cascade-prep-network-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-hiv-tasp-cascade-prep-network-lean4/actions/workflows/verify.yml)
+[![Verify Lean 4](https://github.com/sntntHb/epi-hiv-tasp-cascade-prep-network-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-hiv-tasp-cascade-prep-network-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25575149.svg)](https://doi.org/10.5281/zenodo.25575149)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A standalone, zero-dependency **Lean 4.36.0** formalization of four foundational structural theorems in HIV mathematical epidemiology, paired with live open-data validation against **1990–2024 UNAIDS / WHO / World Bank / Our World in Data** global HIV surveillance datasets.
@@ -30,3 +30,7 @@ lean HivTaspCascadePrepNetwork.lean
 python verify_all.py
 python scripts/generate_figures.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25575149`](https://doi.org/10.5281/zenodo.25575149)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25575148`](https://doi.org/10.5281/zenodo.25575148)
