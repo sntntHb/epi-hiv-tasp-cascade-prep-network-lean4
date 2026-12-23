@@ -1,0 +1,29 @@
+{
+  "title": "HIV Treatment-as-Prevention (TasP), UNAIDS 95–95–95 Cascade Bottlenecks, Acute-Phase Barriers, PrEP Synergy, and Core-Group Network Amplification (Lean 4 Formalization and 2010–2024 Global UNAIDS/WHO Open-Data Validation)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Standalone, zero-dependency <strong>Lean 4.36.0</strong> formalization (release <code>v1.0.0</code>) of four foundational structural theorems in HIV mathematical epidemiology (<code>HivTaspCascadePrepNetwork.lean</code>: 1,733 lines, 170 theorems and lemmas, 45 definitions/structures, 11 instances, 512 audited declarations, 0 non-standard axioms, <code>Init</code>-only) paired with live open-data validation against 1990–2024 UNAIDS / WHO / World Bank / Our World in Data global HIV incidence, ART coverage, and prevalence datasets.</p><p><strong>Machine-Checked Theorems (Parts I–V):</strong> (1) UNAIDS 3-stage care cascade threshold, exact 95–95–95 ceiling (6859/8000 = 85.7375%), and weakest-stage bottleneck priority (<code>tasp_elimination_iff</code>, <code>cascade_bottleneck_priority_iff</code>); (2) acute-phase elimination barrier (R<sub>a</sub> &ge; 1) and chronic threshold inflation (<code>acute_phase_elimination_impossible</code>, <code>acute_phase_raises_threshold</code>); (3) multiplicative TasP + PrEP combination dominance and acute-barrier rescue (<code>tasp_prep_strictly_dominates_single</code>, <code>prep_rescues_acute_barrier</code>); (4) Anderson–May core-group variance inflation and targeted allocation super-efficiency (<code>core_group_raises_vcrit</code>, <code>targeted_core_beats_noncore_and_uniform</code>); and (5) five kernel-decided <code>RatQ</code> witnesses cross-checked across 10,000 exact <code>Fraction</code> trials.</p><p><strong>Empirical Open-Data Validation:</strong> Across n = 136 countries, median UNAIDS Incidence-to-Prevalence Ratio (IPR) falls 63% across ART strata (0.0917 for ART &lt;50% [0/21 &lt; 0.03] &rarr; 0.0617 for 50–75% [3/54 &lt; 0.03] &rarr; 0.0340 for &ge;75% [26/61 &lt; 0.03]). Across n = 124 paired 2010&rarr;latest ART scale-ups (&ge; +20 pp), 42/44 (95.5%) generalized epidemics (&ge;1% prevalence) declined (median &minus;68.0%; 2 exceptions: Guyana, Papua New Guinea), whereas 25/46 (54.3%) concentrated epidemics (&lt;0.2% prevalence) increased or remained flat (median +4.0%). <em>Scope note:</em> Formal proofs verify algebraic properties of the theoretical models and do not constitute a formal resolution of real-world HIV elimination.</p>",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "mathematical epidemiology",
+    "HIV",
+    "Treatment as Prevention",
+    "UNAIDS 95-95-95",
+    "PrEP",
+    "sexual networks",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sntntHb/epi-hiv-tasp-cascade-prep-network-lean4",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

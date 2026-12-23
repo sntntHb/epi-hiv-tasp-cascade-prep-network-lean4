@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalization or empirical analysis, please cite it as below."
+title: "HIV Treatment-as-Prevention (TasP), UNAIDS 95-95-95 Cascade Bottlenecks, Acute-Phase Barriers, PrEP Synergy, and Core-Group Network Amplification (Lean 4 Formalization and 2010-2024 Global UNAIDS/WHO Open-Data Validation)"
+authors:
+  - family-names: "Takeyama"
+    given-names: "Keito"
+date-released: "2026-12-24"
+version: "1.0.0"
+license: "MIT"
+repository-code: "https://github.com/sntntHb/epi-hiv-tasp-cascade-prep-network-lean4"
+keywords:
+  - mathematical epidemiology
+  - HIV
+  - Treatment as Prevention
+  - UNAIDS 95-95-95
+  - PrEP
+  - sexual networks
+  - Lean 4
+  - formal verification

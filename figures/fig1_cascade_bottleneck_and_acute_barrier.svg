@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440">
+  <title>Figure 1: UNAIDS Cascade Ceiling, Acute-Phase Barrier, and PrEP Rescue</title>
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+    .axis { stroke: #334155; stroke-width: 1.4; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.6px; fill: #475569; }
+    .ptitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+    .label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #334155; }
+    .tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .annot { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 600; fill: #0f172a; }
+    .legend { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #1e293b; }
+  </style>
+  <rect class="bg" x="0" y="0" width="980" height="440" rx="6"/>
+  <text class="title" x="24" y="28">Figure 1. UNAIDS Cascade Ceilings (Part I), Acute-Phase Inflation (Part II), &amp; PrEP Rescue (Part III)</text>
+  <text class="subtitle" x="24" y="46">95–95–95 yields 85.74% suppression (eliminates R₀ &lt; 7.01); acute transmission inflates V_crit and requires PrEP when R_a ≥ 1</text>
+  <rect class="panel" x="70" y="82" width="400" height="295"/>
+  <text class="ptitle" x="70" y="72">A. Multiplicative Cascade Attrition &amp; Bottleneck Priority</text>
+  <line class="grid" x1="70" y1="377.0" x2="470" y2="377.0"/>
+  <text class="tick" x="62" y="381.0" text-anchor="end">0%</text>
+  <line class="grid" x1="70" y1="318.0" x2="470" y2="318.0"/>
+  <text class="tick" x="62" y="322.0" text-anchor="end">20%</text>
+  <line class="grid" x1="70" y1="259.0" x2="470" y2="259.0"/>
+  <text class="tick" x="62" y="263.0" text-anchor="end">40%</text>
+  <line class="grid" x1="70" y1="200.0" x2="470" y2="200.0"/>
+  <text class="tick" x="62" y="204.0" text-anchor="end">60%</text>
+  <line class="grid" x1="70" y1="141.0" x2="470" y2="141.0"/>
+  <text class="tick" x="62" y="145.0" text-anchor="end">80%</text>
+  <line class="grid" x1="70" y1="82.0" x2="470" y2="82.0"/>
+  <text class="tick" x="62" y="86.0" text-anchor="end">100%</text>
+  <rect x="88.0" y="161.9" width="44" height="215.1" fill="#64748b" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="110.0" y="146.9" text-anchor="middle" fill="#64748b">72.9%</text>
+  <text class="tick" x="110.0" y="157.9" text-anchor="middle">R₀≤3.69</text>
+  <text class="tick" x="110.0" y="392" text-anchor="middle">90–90–90</text>
+  <rect x="168.0" y="124.1" width="44" height="252.9" fill="#2563eb" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="190.0" y="109.1" text-anchor="middle" fill="#2563eb">85.7%</text>
+  <text class="tick" x="190.0" y="120.1" text-anchor="middle">R₀≤7.01</text>
+  <text class="tick" x="190.0" y="392" text-anchor="middle">95–95–95</text>
+  <rect x="248.0" y="99.3" width="44" height="277.7" fill="#0f766e" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="270.0" y="84.3" text-anchor="middle" fill="#0f766e">94.1%</text>
+  <text class="tick" x="270.0" y="95.3" text-anchor="middle">R₀≤17.0</text>
+  <text class="tick" x="270.0" y="392" text-anchor="middle">98–98–98</text>
+  <rect x="328.0" y="185.8" width="44" height="191.2" fill="#d97706" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="350.0" y="170.8" text-anchor="middle" fill="#d97706">64.8%</text>
+  <text class="tick" x="350.0" y="181.8" text-anchor="middle">+8.1 pp</text>
+  <text class="tick" x="350.0" y="392" text-anchor="middle">70→80%</text>
+  <text class="tick" x="350.0" y="404" text-anchor="middle">(Weakest)</text>
+  <rect x="408.0" y="191.2" width="44" height="185.8" fill="#94a3b8" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="430.0" y="176.2" text-anchor="middle" fill="#94a3b8">63.0%</text>
+  <text class="tick" x="430.0" y="187.2" text-anchor="middle">+6.3 pp</text>
+  <text class="tick" x="430.0" y="392" text-anchor="middle">90→100%</text>
+  <text class="tick" x="430.0" y="404" text-anchor="middle">(Strong)</text>
+  <line class="axis" x1="70" y1="377" x2="470" y2="377"/>
+  <line class="axis" x1="70" y1="82" x2="70" y2="377"/>
+  <text class="label" transform="rotate(-90 22 229.5)" x="22" y="229.5" text-anchor="middle">Net Population Viral Suppression V (%)</text>
+  <rect class="panel" x="545" y="82" width="405" height="295"/>
+  <text class="ptitle" x="545" y="72">B. Acute-Phase Threshold Inflation (R₀ = 3, U=U)</text>
+  <line class="grid" x1="545" y1="377.0" x2="950" y2="377.0"/>
+  <text class="tick" x="537" y="381.0" text-anchor="end">50%</text>
+  <line class="grid" x1="545" y1="323.4" x2="950" y2="323.4"/>
+  <text class="tick" x="537" y="327.4" text-anchor="end">60%</text>
+  <line class="grid" x1="545" y1="269.7" x2="950" y2="269.7"/>
+  <text class="tick" x="537" y="273.7" text-anchor="end">70%</text>
+  <line class="grid" x1="545" y1="216.1" x2="950" y2="216.1"/>
+  <text class="tick" x="537" y="220.1" text-anchor="end">80%</text>
+  <line class="grid" x1="545" y1="162.5" x2="950" y2="162.5"/>
+  <text class="tick" x="537" y="166.5" text-anchor="end">90%</text>
+  <line class="grid" x1="545" y1="108.8" x2="950" y2="108.8"/>
+  <text class="tick" x="537" y="112.8" text-anchor="end">100%</text>
+  <line class="grid" x1="545.0" y1="82" x2="545.0" y2="377"/>
+  <text class="tick" x="545.0" y="393" text-anchor="middle">0.0</text>
+  <line class="grid" x1="638.5" y1="82" x2="638.5" y2="377"/>
+  <text class="tick" x="638.5" y="393" text-anchor="middle">0.3</text>
+  <line class="grid" x1="731.9" y1="82" x2="731.9" y2="377"/>
+  <text class="tick" x="731.9" y="393" text-anchor="middle">0.6</text>
+  <line class="grid" x1="825.4" y1="82" x2="825.4" y2="377"/>
+  <text class="tick" x="825.4" y="393" text-anchor="middle">0.9</text>
+  <line class="grid" x1="856.5" y1="82" x2="856.5" y2="377"/>
+  <text class="tick" x="856.5" y="393" text-anchor="middle">1.0</text>
+  <line class="grid" x1="918.8" y1="82" x2="918.8" y2="377"/>
+  <text class="tick" x="918.8" y="393" text-anchor="middle">1.2</text>
+  <rect x="856.5" y="82" width="93.5" height="295" fill="#fecaca" fill-opacity="0.45"/>
+  <line x1="856.5" y1="82" x2="856.5" y2="377" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text class="annot" x="865.9" y="130.3" fill="#b91c1c">R_a ≥ 1:</text>
+  <text class="tick" x="865.9" y="157.1" fill="#b91c1c">Chronic TasP</text>
+  <text class="tick" x="865.9" y="183.9" fill="#b91c1c">impossible!</text>
+  <line x1="545" y1="287.6" x2="856.5" y2="287.6" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3"/>
+  <text class="tick" x="560.6" y="281.6">Naive homogeneous V_crit = 66.7%</text>
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.8" points="545.00,287.61 551.23,285.21 557.46,282.77 563.69,280.31 569.92,277.81 576.15,275.28 582.38,272.71 588.62,270.10 594.85,267.46 601.08,264.78 607.31,262.06 613.54,259.31 619.77,256.51 626.00,253.68 632.23,250.80 638.46,247.88 644.69,244.91 650.92,241.90 657.15,238.85 663.38,235.74 669.62,232.59 675.85,229.40 682.08,226.15 688.31,222.85 694.54,219.50 700.77,216.09 707.00,212.63 713.23,209.11 719.46,205.54 725.69,201.91 731.92,198.21 738.15,194.46 744.38,190.64 750.62,186.75 756.85,182.80 763.08,178.78 769.31,174.69 775.54,170.52 781.77,166.29 788.00,161.97 794.23,157.58 800.46,153.11 806.69,148.55 812.92,143.91 819.15,139.18 825.38,134.36 831.62,129.45 837.85,124.44 844.08,119.34 850.31,114.13 856.54,108.82"/>
+  <polyline fill="none" stroke="#0f766e" stroke-width="2.8" points="545.00,364.23 551.23,362.34 557.46,360.43 563.69,358.50 569.92,356.53 576.15,354.54 582.38,352.52 588.62,350.48 594.85,348.40 601.08,346.30 607.31,344.16 613.54,342.00 619.77,339.80 626.00,337.57 632.23,335.31 638.46,333.01 644.69,330.68 650.92,328.32 657.15,325.92 663.38,323.48 669.62,321.01 675.85,318.49 682.08,315.94 688.31,313.35 694.54,310.71 700.77,308.04 707.00,305.32 713.23,302.56 719.46,299.75 725.69,296.89 731.92,293.99 738.15,291.04 744.38,288.04 750.62,284.99 756.85,281.88 763.08,278.72 769.31,275.51 775.54,272.24 781.77,268.91 788.00,265.52 794.23,262.06 800.46,258.55 806.69,254.97 812.92,251.32 819.15,247.61 825.38,243.82 831.62,239.96 837.85,236.03 844.08,232.02 850.31,227.93 856.54,223.75 862.77,219.50 869.00,215.15 875.23,210.72 881.46,206.19 887.69,201.57 893.92,196.85 900.15,192.03 906.38,187.11 912.62,182.07 918.85,176.93 925.08,171.67 931.31,166.29 937.54,160.78 943.77,155.15"/>
+  <circle cx="731.9" cy="198.2" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <text class="annot" x="723.9" y="188.2" text-anchor="end" fill="#b91c1c">W2: 66.7%→83.3%</text>
+  <circle cx="918.8" cy="176.9" r="4.5" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+  <text class="annot" x="912.6" y="166.9" text-anchor="end" fill="#0f766e">W3 PrEP Rescue (φu=30%)</text>
+  <line class="axis" x1="545" y1="377" x2="950" y2="377"/>
+  <line class="axis" x1="545" y1="82" x2="545" y2="377"/>
+  <text class="label" x="747.5" y="413" text-anchor="middle">Acute-Phase Reproduction Number R_a</text>
+  <text class="label" transform="rotate(-90 498 229.5)" x="498" y="229.5" text-anchor="middle">Required Chronic Viral Suppression V_crit (%)</text>
+</svg>

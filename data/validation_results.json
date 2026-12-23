@@ -1,0 +1,4036 @@
+{
+  "generated_utc": "2026-12-23T16:41:15.456300+00:00",
+  "datasets": {
+    "owid_hiv_incidence": {
+      "name": "UNAIDS / WHO / OWID Incidence of HIV (per 1,000 uninfected, ages 15-49, 1990-2024)",
+      "url": "https://ourworldindata.org/grapher/incidence-of-hiv-sdgs.csv?v=1&csvType=full&useColumnShortNames=true",
+      "citation": "UNAIDS / WHO Global Health Observatory via Our World in Data (1990-2024).",
+      "bytes": 160174,
+      "rows": 5298,
+      "sha256": "420c6f964402431c2d4b62d6f4273ff87f26e7f8817324833ca2140b176bc978"
+    },
+    "owid_hiv_art_coverage": {
+      "name": "UNAIDS / World Bank / OWID Antiretroviral Therapy Coverage Among PLHIV (%, 2000-2024)",
+      "url": "https://ourworldindata.org/grapher/antiretroviral-therapy-coverage-among-people-living-with-hiv.csv?v=1&csvType=full&useColumnShortNames=true",
+      "citation": "UNAIDS / World Bank WDI (SH.HIV.ARTC.ZS) via Our World in Data (2000-2024).",
+      "bytes": 79543,
+      "rows": 3647,
+      "sha256": "579db53ecebd69f2ec83c44eb5f5ec482e3061297a60dd7c8d4ddb2b0dbc16e0"
+    },
+    "owid_hiv_prevalence": {
+      "name": "UNAIDS / IHME / OWID Share of Population Ages 15-49 Living with HIV (%, 1990-2024)",
+      "url": "https://ourworldindata.org/grapher/share-of-population-infected-with-hiv-ihme.csv?v=1&csvType=full&useColumnShortNames=true",
+      "citation": "UNAIDS / WHO via Our World in Data (1990-2024).",
+      "bytes": 151692,
+      "rows": 5514,
+      "sha256": "ea8a5377918cda84fb00d870e9b5c9d84ede4ac8590cfc9378fe5c22adf2c785"
+    }
+  },
+  "test1_ipr_by_art_coverage": {
+    "n_countries": 136,
+    "strata_by_art": {
+      "art_lt_50": {
+        "n": 21,
+        "median_ipr": 0.0917,
+        "n_below_003": 0,
+        "pct_below_003": 0.0
+      },
+      "art_50_to_75": {
+        "n": 54,
+        "median_ipr": 0.0617,
+        "n_below_003": 3,
+        "pct_below_003": 5.6
+      },
+      "art_ge_75": {
+        "n": 61,
+        "median_ipr": 0.034,
+        "n_below_003": 26,
+        "pct_below_003": 42.6
+      }
+    },
+    "countries": [
+      {
+        "country": "Afghanistan",
+        "iso3": "AFG",
+        "year": 2024,
+        "art_pct": 11.0,
+        "inc_per_1k": 0.0786,
+        "prev_pct": 0.056,
+        "ipr": 0.1414
+      },
+      {
+        "country": "Angola",
+        "iso3": "AGO",
+        "year": 2024,
+        "art_pct": 48.0,
+        "inc_per_1k": 0.8864,
+        "prev_pct": 1.561,
+        "ipr": 0.0568
+      },
+      {
+        "country": "Albania",
+        "iso3": "ALB",
+        "year": 2024,
+        "art_pct": 61.0,
+        "inc_per_1k": 0.0722,
+        "prev_pct": 0.079,
+        "ipr": 0.0913
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "year": 2024,
+        "art_pct": 77.0,
+        "inc_per_1k": 0.0191,
+        "prev_pct": 0.015,
+        "ipr": 0.1278
+      },
+      {
+        "country": "Argentina",
+        "iso3": "ARG",
+        "year": 2024,
+        "art_pct": 79.0,
+        "inc_per_1k": 0.1974,
+        "prev_pct": 0.403,
+        "ipr": 0.0489
+      },
+      {
+        "country": "Armenia",
+        "iso3": "ARM",
+        "year": 2024,
+        "art_pct": 52.0,
+        "inc_per_1k": 0.3815,
+        "prev_pct": 0.373,
+        "ipr": 0.1022
+      },
+      {
+        "country": "Australia",
+        "iso3": "AUS",
+        "year": 2022,
+        "art_pct": 86.0,
+        "inc_per_1k": 0.0364,
+        "prev_pct": 0.106,
+        "ipr": 0.0342
+      },
+      {
+        "country": "Azerbaijan",
+        "iso3": "AZE",
+        "year": 2024,
+        "art_pct": 86.0,
+        "inc_per_1k": 0.0604,
+        "prev_pct": 0.132,
+        "ipr": 0.0459
+      },
+      {
+        "country": "Burundi",
+        "iso3": "BDI",
+        "year": 2024,
+        "art_pct": 93.0,
+        "inc_per_1k": 0.1402,
+        "prev_pct": 0.779,
+        "ipr": 0.018
+      },
+      {
+        "country": "Belgium",
+        "iso3": "BEL",
+        "year": 2023,
+        "art_pct": 88.0,
+        "inc_per_1k": 0.083,
+        "prev_pct": 0.201,
+        "ipr": 0.0413
+      },
+      {
+        "country": "Benin",
+        "iso3": "BEN",
+        "year": 2024,
+        "art_pct": 87.0,
+        "inc_per_1k": 0.1232,
+        "prev_pct": 0.661,
+        "ipr": 0.0186
+      },
+      {
+        "country": "Burkina Faso",
+        "iso3": "BFA",
+        "year": 2024,
+        "art_pct": 82.0,
+        "inc_per_1k": 0.1767,
+        "prev_pct": 0.521,
+        "ipr": 0.034
+      },
+      {
+        "country": "Bangladesh",
+        "iso3": "BGD",
+        "year": 2024,
+        "art_pct": 41.0,
+        "inc_per_1k": 0.0114,
+        "prev_pct": 0.014,
+        "ipr": 0.0794
+      },
+      {
+        "country": "Bulgaria",
+        "iso3": "BGR",
+        "year": 2024,
+        "art_pct": 62.0,
+        "inc_per_1k": 0.0764,
+        "prev_pct": 0.115,
+        "ipr": 0.0666
+      },
+      {
+        "country": "Bahrain",
+        "iso3": "BHR",
+        "year": 2024,
+        "art_pct": 55.0,
+        "inc_per_1k": 0.0582,
+        "prev_pct": 0.056,
+        "ipr": 0.1043
+      },
+      {
+        "country": "Bahamas",
+        "iso3": "BHS",
+        "year": 2024,
+        "art_pct": 74.0,
+        "inc_per_1k": 0.1934,
+        "prev_pct": 1.057,
+        "ipr": 0.0183
+      },
+      {
+        "country": "Belize",
+        "iso3": "BLZ",
+        "year": 2024,
+        "art_pct": 50.0,
+        "inc_per_1k": 0.7462,
+        "prev_pct": 1.166,
+        "ipr": 0.064
+      },
+      {
+        "country": "Bolivia",
+        "iso3": "BOL",
+        "year": 2024,
+        "art_pct": 60.0,
+        "inc_per_1k": 0.2677,
+        "prev_pct": 0.363,
+        "ipr": 0.0737
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "year": 2024,
+        "art_pct": 73.0,
+        "inc_per_1k": 0.4674,
+        "prev_pct": 0.747,
+        "ipr": 0.0626
+      },
+      {
+        "country": "Barbados",
+        "iso3": "BRB",
+        "year": 2024,
+        "art_pct": 60.0,
+        "inc_per_1k": 0.5495,
+        "prev_pct": 1.049,
+        "ipr": 0.0524
+      },
+      {
+        "country": "Bhutan",
+        "iso3": "BTN",
+        "year": 2024,
+        "art_pct": 70.0,
+        "inc_per_1k": 0.151,
+        "prev_pct": 0.17,
+        "ipr": 0.0889
+      },
+      {
+        "country": "Botswana",
+        "iso3": "BWA",
+        "year": 2024,
+        "art_pct": 95.0,
+        "inc_per_1k": 3.0571,
+        "prev_pct": 15.742,
+        "ipr": 0.0194
+      },
+      {
+        "country": "Central African Republic",
+        "iso3": "CAF",
+        "year": 2024,
+        "art_pct": 66.0,
+        "inc_per_1k": 0.9528,
+        "prev_pct": 2.421,
+        "ipr": 0.0394
+      },
+      {
+        "country": "Canada",
+        "iso3": "CAN",
+        "year": 2022,
+        "art_pct": 76.0,
+        "inc_per_1k": 0.0942,
+        "prev_pct": 0.148,
+        "ipr": 0.0638
+      },
+      {
+        "country": "Switzerland",
+        "iso3": "CHE",
+        "year": 2023,
+        "art_pct": 90.0,
+        "inc_per_1k": 0.0735,
+        "prev_pct": 0.175,
+        "ipr": 0.0421
+      },
+      {
+        "country": "Chile",
+        "iso3": "CHL",
+        "year": 2024,
+        "art_pct": 71.0,
+        "inc_per_1k": 0.3755,
+        "prev_pct": 0.666,
+        "ipr": 0.0564
+      },
+      {
+        "country": "Cote d'Ivoire",
+        "iso3": "CIV",
+        "year": 2024,
+        "art_pct": 78.0,
+        "inc_per_1k": 0.4138,
+        "prev_pct": 1.675,
+        "ipr": 0.0247
+      },
+      {
+        "country": "Cameroon",
+        "iso3": "CMR",
+        "year": 2024,
+        "art_pct": 88.0,
+        "inc_per_1k": 0.695,
+        "prev_pct": 2.519,
+        "ipr": 0.0276
+      },
+      {
+        "country": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "year": 2024,
+        "art_pct": 71.0,
+        "inc_per_1k": 0.2872,
+        "prev_pct": 0.748,
+        "ipr": 0.0384
+      },
+      {
+        "country": "Congo",
+        "iso3": "COG",
+        "year": 2024,
+        "art_pct": 34.0,
+        "inc_per_1k": 2.7142,
+        "prev_pct": 3.234,
+        "ipr": 0.0839
+      },
+      {
+        "country": "Colombia",
+        "iso3": "COL",
+        "year": 2023,
+        "art_pct": 66.0,
+        "inc_per_1k": 0.4166,
+        "prev_pct": 0.593,
+        "ipr": 0.0702
+      },
+      {
+        "country": "Comoros",
+        "iso3": "COM",
+        "year": 2024,
+        "art_pct": 84.0,
+        "inc_per_1k": 0.0186,
+        "prev_pct": 0.027,
+        "ipr": 0.0691
+      },
+      {
+        "country": "Cape Verde",
+        "iso3": "CPV",
+        "year": 2024,
+        "art_pct": 80.0,
+        "inc_per_1k": 0.6751,
+        "prev_pct": 0.916,
+        "ipr": 0.0737
+      },
+      {
+        "country": "Costa Rica",
+        "iso3": "CRI",
+        "year": 2024,
+        "art_pct": 62.0,
+        "inc_per_1k": 0.4136,
+        "prev_pct": 0.63,
+        "ipr": 0.0656
+      },
+      {
+        "country": "Cuba",
+        "iso3": "CUB",
+        "year": 2024,
+        "art_pct": 68.0,
+        "inc_per_1k": 0.3529,
+        "prev_pct": 0.632,
+        "ipr": 0.0558
+      },
+      {
+        "country": "Germany",
+        "iso3": "DEU",
+        "year": 2023,
+        "art_pct": 93.0,
+        "inc_per_1k": 0.0603,
+        "prev_pct": 0.152,
+        "ipr": 0.0396
+      },
+      {
+        "country": "Djibouti",
+        "iso3": "DJI",
+        "year": 2024,
+        "art_pct": 25.0,
+        "inc_per_1k": 0.5732,
+        "prev_pct": 0.91,
+        "ipr": 0.063
+      },
+      {
+        "country": "Denmark",
+        "iso3": "DNK",
+        "year": 2023,
+        "art_pct": 92.0,
+        "inc_per_1k": 0.0227,
+        "prev_pct": 0.078,
+        "ipr": 0.0292
+      },
+      {
+        "country": "Dominican Republic",
+        "iso3": "DOM",
+        "year": 2024,
+        "art_pct": 66.0,
+        "inc_per_1k": 0.574,
+        "prev_pct": 1.03,
+        "ipr": 0.0557
+      },
+      {
+        "country": "Algeria",
+        "iso3": "DZA",
+        "year": 2024,
+        "art_pct": 68.0,
+        "inc_per_1k": 0.1,
+        "prev_pct": 0.097,
+        "ipr": 0.1029
+      },
+      {
+        "country": "Ecuador",
+        "iso3": "ECU",
+        "year": 2024,
+        "art_pct": 82.0,
+        "inc_per_1k": 0.175,
+        "prev_pct": 0.42,
+        "ipr": 0.0417
+      },
+      {
+        "country": "Egypt",
+        "iso3": "EGY",
+        "year": 2024,
+        "art_pct": 45.0,
+        "inc_per_1k": 0.0963,
+        "prev_pct": 0.078,
+        "ipr": 0.1242
+      },
+      {
+        "country": "Eritrea",
+        "iso3": "ERI",
+        "year": 2024,
+        "art_pct": 72.0,
+        "inc_per_1k": 0.1819,
+        "prev_pct": 0.401,
+        "ipr": 0.0454
+      },
+      {
+        "country": "Spain",
+        "iso3": "ESP",
+        "year": 2022,
+        "art_pct": 90.0,
+        "inc_per_1k": 0.1432,
+        "prev_pct": 0.298,
+        "ipr": 0.0481
+      },
+      {
+        "country": "Estonia",
+        "iso3": "EST",
+        "year": 2022,
+        "art_pct": 69.0,
+        "inc_per_1k": 0.0983,
+        "prev_pct": 0.751,
+        "ipr": 0.0131
+      },
+      {
+        "country": "Ethiopia",
+        "iso3": "ETH",
+        "year": 2024,
+        "art_pct": 88.0,
+        "inc_per_1k": 0.1156,
+        "prev_pct": 0.675,
+        "ipr": 0.0171
+      },
+      {
+        "country": "Fiji",
+        "iso3": "FJI",
+        "year": 2024,
+        "art_pct": 24.0,
+        "inc_per_1k": 2.4752,
+        "prev_pct": 1.042,
+        "ipr": 0.2376
+      },
+      {
+        "country": "France",
+        "iso3": "FRA",
+        "year": 2022,
+        "art_pct": 91.0,
+        "inc_per_1k": 0.1023,
+        "prev_pct": 0.282,
+        "ipr": 0.0363
+      },
+      {
+        "country": "Gabon",
+        "iso3": "GAB",
+        "year": 2024,
+        "art_pct": 64.0,
+        "inc_per_1k": 0.9794,
+        "prev_pct": 2.799,
+        "ipr": 0.035
+      },
+      {
+        "country": "United Kingdom",
+        "iso3": "GBR",
+        "year": 2023,
+        "art_pct": 94.0,
+        "inc_per_1k": 0.0526,
+        "prev_pct": 0.19,
+        "ipr": 0.0276
+      },
+      {
+        "country": "Georgia",
+        "iso3": "GEO",
+        "year": 2024,
+        "art_pct": 72.0,
+        "inc_per_1k": 0.2973,
+        "prev_pct": 0.372,
+        "ipr": 0.08
+      },
+      {
+        "country": "Ghana",
+        "iso3": "GHA",
+        "year": 2024,
+        "art_pct": 47.0,
+        "inc_per_1k": 0.7902,
+        "prev_pct": 1.49,
+        "ipr": 0.053
+      },
+      {
+        "country": "Guinea",
+        "iso3": "GIN",
+        "year": 2024,
+        "art_pct": 74.0,
+        "inc_per_1k": 0.4778,
+        "prev_pct": 1.337,
+        "ipr": 0.0357
+      },
+      {
+        "country": "Gambia",
+        "iso3": "GMB",
+        "year": 2024,
+        "art_pct": 44.0,
+        "inc_per_1k": 0.6543,
+        "prev_pct": 1.285,
+        "ipr": 0.0509
+      },
+      {
+        "country": "Guinea-Bissau",
+        "iso3": "GNB",
+        "year": 2024,
+        "art_pct": 79.0,
+        "inc_per_1k": 0.5679,
+        "prev_pct": 2.164,
+        "ipr": 0.0262
+      },
+      {
+        "country": "Greece",
+        "iso3": "GRC",
+        "year": 2024,
+        "art_pct": 66.0,
+        "inc_per_1k": 0.1235,
+        "prev_pct": 0.27,
+        "ipr": 0.0458
+      },
+      {
+        "country": "Guatemala",
+        "iso3": "GTM",
+        "year": 2024,
+        "art_pct": 78.0,
+        "inc_per_1k": 0.1291,
+        "prev_pct": 0.226,
+        "ipr": 0.0572
+      },
+      {
+        "country": "Guyana",
+        "iso3": "GUY",
+        "year": 2024,
+        "art_pct": 69.0,
+        "inc_per_1k": 1.1812,
+        "prev_pct": 1.568,
+        "ipr": 0.0754
+      },
+      {
+        "country": "Honduras",
+        "iso3": "HND",
+        "year": 2024,
+        "art_pct": 74.0,
+        "inc_per_1k": 0.0584,
+        "prev_pct": 0.163,
+        "ipr": 0.0359
+      },
+      {
+        "country": "Croatia",
+        "iso3": "HRV",
+        "year": 2024,
+        "art_pct": 85.0,
+        "inc_per_1k": 0.0239,
+        "prev_pct": 0.067,
+        "ipr": 0.0356
+      },
+      {
+        "country": "Haiti",
+        "iso3": "HTI",
+        "year": 2024,
+        "art_pct": 87.0,
+        "inc_per_1k": 0.7002,
+        "prev_pct": 1.649,
+        "ipr": 0.0425
+      },
+      {
+        "country": "Indonesia",
+        "iso3": "IDN",
+        "year": 2024,
+        "art_pct": 41.0,
+        "inc_per_1k": 0.1532,
+        "prev_pct": 0.355,
+        "ipr": 0.0431
+      },
+      {
+        "country": "Ireland",
+        "iso3": "IRL",
+        "year": 2024,
+        "art_pct": 98.0,
+        "inc_per_1k": 0.0659,
+        "prev_pct": 0.224,
+        "ipr": 0.0294
+      },
+      {
+        "country": "Iraq",
+        "iso3": "IRQ",
+        "year": 2024,
+        "art_pct": 66.0,
+        "inc_per_1k": 0.0287,
+        "prev_pct": 0.012,
+        "ipr": 0.2359
+      },
+      {
+        "country": "Iceland",
+        "iso3": "ISL",
+        "year": 2024,
+        "art_pct": 88.0,
+        "inc_per_1k": 0.0847,
+        "prev_pct": 0.12,
+        "ipr": 0.0707
+      },
+      {
+        "country": "Italy",
+        "iso3": "ITA",
+        "year": 2023,
+        "art_pct": 86.0,
+        "inc_per_1k": 0.1479,
+        "prev_pct": 0.253,
+        "ipr": 0.0584
+      },
+      {
+        "country": "Jamaica",
+        "iso3": "JAM",
+        "year": 2024,
+        "art_pct": 54.0,
+        "inc_per_1k": 0.5665,
+        "prev_pct": 1.138,
+        "ipr": 0.0498
+      },
+      {
+        "country": "Jordan",
+        "iso3": "JOR",
+        "year": 2024,
+        "art_pct": 64.0,
+        "inc_per_1k": 0.0063,
+        "prev_pct": 0.009,
+        "ipr": 0.0731
+      },
+      {
+        "country": "Kazakhstan",
+        "iso3": "KAZ",
+        "year": 2024,
+        "art_pct": 74.0,
+        "inc_per_1k": 0.2123,
+        "prev_pct": 0.327,
+        "ipr": 0.0649
+      },
+      {
+        "country": "Kenya",
+        "iso3": "KEN",
+        "year": 2024,
+        "art_pct": 87.0,
+        "inc_per_1k": 0.5258,
+        "prev_pct": 3.029,
+        "ipr": 0.0174
+      },
+      {
+        "country": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "year": 2024,
+        "art_pct": 53.0,
+        "inc_per_1k": 0.2326,
+        "prev_pct": 0.272,
+        "ipr": 0.0857
+      },
+      {
+        "country": "Cambodia",
+        "iso3": "KHM",
+        "year": 2024,
+        "art_pct": 92.0,
+        "inc_per_1k": 0.1316,
+        "prev_pct": 0.504,
+        "ipr": 0.0261
+      },
+      {
+        "country": "Laos",
+        "iso3": "LAO",
+        "year": 2024,
+        "art_pct": 64.0,
+        "inc_per_1k": 0.2722,
+        "prev_pct": 0.418,
+        "ipr": 0.0651
+      },
+      {
+        "country": "Libya",
+        "iso3": "LBY",
+        "year": 2023,
+        "art_pct": 50.0,
+        "inc_per_1k": 0.1047,
+        "prev_pct": 0.131,
+        "ipr": 0.0801
+      },
+      {
+        "country": "Sri Lanka",
+        "iso3": "LKA",
+        "year": 2024,
+        "art_pct": 71.0,
+        "inc_per_1k": 0.0332,
+        "prev_pct": 0.036,
+        "ipr": 0.0926
+      },
+      {
+        "country": "Lesotho",
+        "iso3": "LSO",
+        "year": 2024,
+        "art_pct": 94.0,
+        "inc_per_1k": 3.0871,
+        "prev_pct": 17.128,
+        "ipr": 0.018
+      },
+      {
+        "country": "Lithuania",
+        "iso3": "LTU",
+        "year": 2024,
+        "art_pct": 52.0,
+        "inc_per_1k": 0.1164,
+        "prev_pct": 0.216,
+        "ipr": 0.054
+      },
+      {
+        "country": "Luxembourg",
+        "iso3": "LUX",
+        "year": 2024,
+        "art_pct": 84.0,
+        "inc_per_1k": 0.1373,
+        "prev_pct": 0.282,
+        "ipr": 0.0487
+      },
+      {
+        "country": "Latvia",
+        "iso3": "LVA",
+        "year": 2024,
+        "art_pct": 52.0,
+        "inc_per_1k": 0.1864,
+        "prev_pct": 0.518,
+        "ipr": 0.036
+      },
+      {
+        "country": "Morocco",
+        "iso3": "MAR",
+        "year": 2024,
+        "art_pct": 76.0,
+        "inc_per_1k": 0.0441,
+        "prev_pct": 0.076,
+        "ipr": 0.0577
+      },
+      {
+        "country": "Moldova",
+        "iso3": "MDA",
+        "year": 2024,
+        "art_pct": 53.0,
+        "inc_per_1k": 0.4773,
+        "prev_pct": 0.919,
+        "ipr": 0.0519
+      },
+      {
+        "country": "Madagascar",
+        "iso3": "MDG",
+        "year": 2024,
+        "art_pct": 29.0,
+        "inc_per_1k": 0.904,
+        "prev_pct": 0.479,
+        "ipr": 0.1888
+      },
+      {
+        "country": "Maldives",
+        "iso3": "MDV",
+        "year": 2024,
+        "art_pct": 48.0,
+        "inc_per_1k": 0.0201,
+        "prev_pct": 0.017,
+        "ipr": 0.1197
+      },
+      {
+        "country": "Mexico",
+        "iso3": "MEX",
+        "year": 2024,
+        "art_pct": 65.0,
+        "inc_per_1k": 0.3002,
+        "prev_pct": 0.457,
+        "ipr": 0.0656
+      },
+      {
+        "country": "North Macedonia",
+        "iso3": "MKD",
+        "year": 2024,
+        "art_pct": 59.0,
+        "inc_per_1k": 0.0671,
+        "prev_pct": 0.08,
+        "ipr": 0.0835
+      },
+      {
+        "country": "Mali",
+        "iso3": "MLI",
+        "year": 2024,
+        "art_pct": 68.0,
+        "inc_per_1k": 0.2483,
+        "prev_pct": 0.757,
+        "ipr": 0.0328
+      },
+      {
+        "country": "Malta",
+        "iso3": "MLT",
+        "year": 2024,
+        "art_pct": 69.0,
+        "inc_per_1k": 0.1786,
+        "prev_pct": 0.295,
+        "ipr": 0.0604
+      },
+      {
+        "country": "Myanmar",
+        "iso3": "MMR",
+        "year": 2024,
+        "art_pct": 75.0,
+        "inc_per_1k": 0.334,
+        "prev_pct": 0.889,
+        "ipr": 0.0376
+      },
+      {
+        "country": "Montenegro",
+        "iso3": "MNE",
+        "year": 2024,
+        "art_pct": 61.0,
+        "inc_per_1k": 0.1149,
+        "prev_pct": 0.146,
+        "ipr": 0.0787
+      },
+      {
+        "country": "Mongolia",
+        "iso3": "MNG",
+        "year": 2024,
+        "art_pct": 41.0,
+        "inc_per_1k": 0.0266,
+        "prev_pct": 0.03,
+        "ipr": 0.0891
+      },
+      {
+        "country": "Mozambique",
+        "iso3": "MOZ",
+        "year": 2024,
+        "art_pct": 82.0,
+        "inc_per_1k": 4.9103,
+        "prev_pct": 11.464,
+        "ipr": 0.0428
+      },
+      {
+        "country": "Mauritania",
+        "iso3": "MRT",
+        "year": 2024,
+        "art_pct": 76.0,
+        "inc_per_1k": 0.0534,
+        "prev_pct": 0.14,
+        "ipr": 0.0383
+      },
+      {
+        "country": "Malawi",
+        "iso3": "MWI",
+        "year": 2024,
+        "art_pct": 90.0,
+        "inc_per_1k": 0.9153,
+        "prev_pct": 6.245,
+        "ipr": 0.0147
+      },
+      {
+        "country": "Malaysia",
+        "iso3": "MYS",
+        "year": 2024,
+        "art_pct": 60.0,
+        "inc_per_1k": 0.1253,
+        "prev_pct": 0.288,
+        "ipr": 0.0436
+      },
+      {
+        "country": "Namibia",
+        "iso3": "NAM",
+        "year": 2024,
+        "art_pct": 95.0,
+        "inc_per_1k": 2.6405,
+        "prev_pct": 8.967,
+        "ipr": 0.0294
+      },
+      {
+        "country": "Niger",
+        "iso3": "NER",
+        "year": 2024,
+        "art_pct": 66.0,
+        "inc_per_1k": 0.0594,
+        "prev_pct": 0.15,
+        "ipr": 0.0395
+      },
+      {
+        "country": "Nigeria",
+        "iso3": "NGA",
+        "year": 2024,
+        "art_pct": 83.0,
+        "inc_per_1k": 0.2594,
+        "prev_pct": 1.16,
+        "ipr": 0.0224
+      },
+      {
+        "country": "Netherlands",
+        "iso3": "NLD",
+        "year": 2023,
+        "art_pct": 89.0,
+        "inc_per_1k": 0.0358,
+        "prev_pct": 0.149,
+        "ipr": 0.0241
+      },
+      {
+        "country": "Nepal",
+        "iso3": "NPL",
+        "year": 2024,
+        "art_pct": 77.0,
+        "inc_per_1k": 0.0341,
+        "prev_pct": 0.135,
+        "ipr": 0.0253
+      },
+      {
+        "country": "New Zealand",
+        "iso3": "NZL",
+        "year": 2024,
+        "art_pct": 84.0,
+        "inc_per_1k": 0.0249,
+        "prev_pct": 0.085,
+        "ipr": 0.0295
+      },
+      {
+        "country": "Oman",
+        "iso3": "OMN",
+        "year": 2024,
+        "art_pct": 68.0,
+        "inc_per_1k": 0.0364,
+        "prev_pct": 0.079,
+        "ipr": 0.0463
+      },
+      {
+        "country": "Panama",
+        "iso3": "PAN",
+        "year": 2024,
+        "art_pct": 67.0,
+        "inc_per_1k": 0.6317,
+        "prev_pct": 1.118,
+        "ipr": 0.0565
+      },
+      {
+        "country": "Peru",
+        "iso3": "PER",
+        "year": 2024,
+        "art_pct": 80.0,
+        "inc_per_1k": 0.3297,
+        "prev_pct": 0.448,
+        "ipr": 0.0736
+      },
+      {
+        "country": "Philippines",
+        "iso3": "PHL",
+        "year": 2024,
+        "art_pct": 40.0,
+        "inc_per_1k": 0.4775,
+        "prev_pct": 0.33,
+        "ipr": 0.1447
+      },
+      {
+        "country": "Papua New Guinea",
+        "iso3": "PNG",
+        "year": 2024,
+        "art_pct": 46.0,
+        "inc_per_1k": 1.3769,
+        "prev_pct": 1.501,
+        "ipr": 0.0917
+      },
+      {
+        "country": "Paraguay",
+        "iso3": "PRY",
+        "year": 2024,
+        "art_pct": 58.0,
+        "inc_per_1k": 0.3036,
+        "prev_pct": 0.491,
+        "ipr": 0.0619
+      },
+      {
+        "country": "Qatar",
+        "iso3": "QAT",
+        "year": 2024,
+        "art_pct": 46.0,
+        "inc_per_1k": 0.0654,
+        "prev_pct": 0.038,
+        "ipr": 0.1712
+      },
+      {
+        "country": "Romania",
+        "iso3": "ROU",
+        "year": 2024,
+        "art_pct": 89.0,
+        "inc_per_1k": 0.0432,
+        "prev_pct": 0.155,
+        "ipr": 0.0279
+      },
+      {
+        "country": "Rwanda",
+        "iso3": "RWA",
+        "year": 2024,
+        "art_pct": 96.0,
+        "inc_per_1k": 0.2897,
+        "prev_pct": 2.022,
+        "ipr": 0.0143
+      },
+      {
+        "country": "Saudi Arabia",
+        "iso3": "SAU",
+        "year": 2024,
+        "art_pct": 93.0,
+        "inc_per_1k": 0.0648,
+        "prev_pct": 0.045,
+        "ipr": 0.144
+      },
+      {
+        "country": "Sudan",
+        "iso3": "SDN",
+        "year": 2024,
+        "art_pct": 20.0,
+        "inc_per_1k": 0.2313,
+        "prev_pct": 0.176,
+        "ipr": 0.1314
+      },
+      {
+        "country": "Senegal",
+        "iso3": "SEN",
+        "year": 2024,
+        "art_pct": 79.0,
+        "inc_per_1k": 0.2803,
+        "prev_pct": 0.33,
+        "ipr": 0.085
+      },
+      {
+        "country": "Singapore",
+        "iso3": "SGP",
+        "year": 2023,
+        "art_pct": 86.0,
+        "inc_per_1k": 0.0487,
+        "prev_pct": 0.132,
+        "ipr": 0.0369
+      },
+      {
+        "country": "Sierra Leone",
+        "iso3": "SLE",
+        "year": 2024,
+        "art_pct": 86.0,
+        "inc_per_1k": 0.3766,
+        "prev_pct": 1.373,
+        "ipr": 0.0274
+      },
+      {
+        "country": "El Salvador",
+        "iso3": "SLV",
+        "year": 2024,
+        "art_pct": 76.0,
+        "inc_per_1k": 0.2565,
+        "prev_pct": 0.416,
+        "ipr": 0.0617
+      },
+      {
+        "country": "Somalia",
+        "iso3": "SOM",
+        "year": 2022,
+        "art_pct": 49.0,
+        "inc_per_1k": 0.0273,
+        "prev_pct": 0.068,
+        "ipr": 0.0401
+      },
+      {
+        "country": "Serbia",
+        "iso3": "SRB",
+        "year": 2024,
+        "art_pct": 65.0,
+        "inc_per_1k": 0.0647,
+        "prev_pct": 0.105,
+        "ipr": 0.0615
+      },
+      {
+        "country": "South Sudan",
+        "iso3": "SSD",
+        "year": 2024,
+        "art_pct": 50.0,
+        "inc_per_1k": 0.795,
+        "prev_pct": 1.522,
+        "ipr": 0.0522
+      },
+      {
+        "country": "Suriname",
+        "iso3": "SUR",
+        "year": 2024,
+        "art_pct": 49.0,
+        "inc_per_1k": 1.0994,
+        "prev_pct": 1.596,
+        "ipr": 0.0689
+      },
+      {
+        "country": "Slovenia",
+        "iso3": "SVN",
+        "year": 2024,
+        "art_pct": 86.0,
+        "inc_per_1k": 0.0329,
+        "prev_pct": 0.08,
+        "ipr": 0.0411
+      },
+      {
+        "country": "Eswatini",
+        "iso3": "SWZ",
+        "year": 2024,
+        "art_pct": 94.0,
+        "inc_per_1k": 7.4899,
+        "prev_pct": 23.38,
+        "ipr": 0.032
+      },
+      {
+        "country": "Syria",
+        "iso3": "SYR",
+        "year": 2024,
+        "art_pct": 55.0,
+        "inc_per_1k": 0.0035,
+        "prev_pct": 0.005,
+        "ipr": 0.0706
+      },
+      {
+        "country": "Chad",
+        "iso3": "TCD",
+        "year": 2024,
+        "art_pct": 65.0,
+        "inc_per_1k": 0.3024,
+        "prev_pct": 0.922,
+        "ipr": 0.0328
+      },
+      {
+        "country": "Togo",
+        "iso3": "TGO",
+        "year": 2024,
+        "art_pct": 92.0,
+        "inc_per_1k": 0.5758,
+        "prev_pct": 1.638,
+        "ipr": 0.0351
+      },
+      {
+        "country": "Thailand",
+        "iso3": "THA",
+        "year": 2024,
+        "art_pct": 88.0,
+        "inc_per_1k": 0.2295,
+        "prev_pct": 1.006,
+        "ipr": 0.0228
+      },
+      {
+        "country": "Tajikistan",
+        "iso3": "TJK",
+        "year": 2024,
+        "art_pct": 81.0,
+        "inc_per_1k": 0.0578,
+        "prev_pct": 0.191,
+        "ipr": 0.0302
+      },
+      {
+        "country": "East Timor",
+        "iso3": "TLS",
+        "year": 2024,
+        "art_pct": 61.0,
+        "inc_per_1k": 0.1904,
+        "prev_pct": 0.218,
+        "ipr": 0.0874
+      },
+      {
+        "country": "Tunisia",
+        "iso3": "TUN",
+        "year": 2024,
+        "art_pct": 29.0,
+        "inc_per_1k": 0.1006,
+        "prev_pct": 0.103,
+        "ipr": 0.0981
+      },
+      {
+        "country": "Tanzania",
+        "iso3": "TZA",
+        "year": 2024,
+        "art_pct": 87.0,
+        "inc_per_1k": 1.1329,
+        "prev_pct": 3.54,
+        "ipr": 0.032
+      },
+      {
+        "country": "Uganda",
+        "iso3": "UGA",
+        "year": 2024,
+        "art_pct": 85.0,
+        "inc_per_1k": 1.4212,
+        "prev_pct": 4.937,
+        "ipr": 0.0288
+      },
+      {
+        "country": "Venezuela",
+        "iso3": "VEN",
+        "year": 2024,
+        "art_pct": 57.0,
+        "inc_per_1k": 0.537,
+        "prev_pct": 0.576,
+        "ipr": 0.0932
+      },
+      {
+        "country": "Vietnam",
+        "iso3": "VNM",
+        "year": 2024,
+        "art_pct": 74.0,
+        "inc_per_1k": 0.1137,
+        "prev_pct": 0.44,
+        "ipr": 0.0259
+      },
+      {
+        "country": "Yemen",
+        "iso3": "YEM",
+        "year": 2024,
+        "art_pct": 29.0,
+        "inc_per_1k": 0.0671,
+        "prev_pct": 0.069,
+        "ipr": 0.0972
+      },
+      {
+        "country": "South Africa",
+        "iso3": "ZAF",
+        "year": 2024,
+        "art_pct": 81.0,
+        "inc_per_1k": 5.245,
+        "prev_pct": 17.201,
+        "ipr": 0.0305
+      },
+      {
+        "country": "Zambia",
+        "iso3": "ZMB",
+        "year": 2024,
+        "art_pct": 94.0,
+        "inc_per_1k": 2.7551,
+        "prev_pct": 9.386,
+        "ipr": 0.0294
+      },
+      {
+        "country": "Zimbabwe",
+        "iso3": "ZWE",
+        "year": 2024,
+        "art_pct": 95.0,
+        "inc_per_1k": 1.4385,
+        "prev_pct": 9.783,
+        "ipr": 0.0147
+      }
+    ]
+  },
+  "test2_paired_art_scaleup_stratified": {
+    "overall": {
+      "n": 124,
+      "n_declined": 85,
+      "pct_declined": 68.5,
+      "n_increased_or_flat": 39,
+      "median_art_gain_pp": 43.5,
+      "median_inc_pct_change": -30.2
+    },
+    "by_epidemic_type": {
+      "generalized_ge_1pct": {
+        "n": 44,
+        "n_declined": 42,
+        "pct_declined": 95.5,
+        "n_increased_or_flat": 2,
+        "median_art_gain_pp": 55.5,
+        "median_inc_pct_change": -68.0
+      },
+      "intermediate_0.2_to_1pct": {
+        "n": 34,
+        "n_declined": 22,
+        "pct_declined": 64.7,
+        "n_increased_or_flat": 12,
+        "median_art_gain_pp": 41.0,
+        "median_inc_pct_change": -17.6
+      },
+      "concentrated_lt_0.2pct": {
+        "n": 46,
+        "n_declined": 21,
+        "pct_declined": 45.7,
+        "n_increased_or_flat": 25,
+        "median_art_gain_pp": 37.5,
+        "median_inc_pct_change": 4.0
+      }
+    },
+    "top_generalized_declines": [
+      {
+        "country": "Lesotho",
+        "iso3": "LSO",
+        "year_end": 2024,
+        "prev_2010_pct": 24.777,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 33.0,
+        "art_end_pct": 94.0,
+        "art_gain_pp": 61.0,
+        "inc_2010": 22.8881,
+        "inc_end": 3.0871,
+        "inc_pct_change": -86.5
+      },
+      {
+        "country": "Malawi",
+        "iso3": "MWI",
+        "year_end": 2024,
+        "prev_2010_pct": 10.658,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 27.0,
+        "art_end_pct": 90.0,
+        "art_gain_pp": 63.0,
+        "inc_2010": 6.6699,
+        "inc_end": 0.9153,
+        "inc_pct_change": -86.3
+      },
+      {
+        "country": "Zimbabwe",
+        "iso3": "ZWE",
+        "year_end": 2024,
+        "prev_2010_pct": 16.316,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 26.0,
+        "art_end_pct": 95.0,
+        "art_gain_pp": 69.0,
+        "inc_2010": 10.1262,
+        "inc_end": 1.4385,
+        "inc_pct_change": -85.8
+      },
+      {
+        "country": "Rwanda",
+        "iso3": "RWA",
+        "year_end": 2024,
+        "prev_2010_pct": 3.67,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 37.0,
+        "art_end_pct": 96.0,
+        "art_gain_pp": 59.0,
+        "inc_2010": 1.7839,
+        "inc_end": 0.2897,
+        "inc_pct_change": -83.8
+      },
+      {
+        "country": "Nigeria",
+        "iso3": "NGA",
+        "year_end": 2024,
+        "prev_2010_pct": 1.953,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 18.0,
+        "art_end_pct": 83.0,
+        "art_gain_pp": 65.0,
+        "inc_2010": 1.3644,
+        "inc_end": 0.2594,
+        "inc_pct_change": -81.0
+      },
+      {
+        "country": "Burundi",
+        "iso3": "BDI",
+        "year_end": 2024,
+        "prev_2010_pct": 1.637,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 23.0,
+        "art_end_pct": 93.0,
+        "art_gain_pp": 70.0,
+        "inc_2010": 0.7173,
+        "inc_end": 0.1402,
+        "inc_pct_change": -80.5
+      },
+      {
+        "country": "Kenya",
+        "iso3": "KEN",
+        "year_end": 2024,
+        "prev_2010_pct": 5.451,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 31.0,
+        "art_end_pct": 87.0,
+        "art_gain_pp": 56.0,
+        "inc_2010": 2.5863,
+        "inc_end": 0.5258,
+        "inc_pct_change": -79.7
+      },
+      {
+        "country": "Guinea-Bissau",
+        "iso3": "GNB",
+        "year_end": 2024,
+        "prev_2010_pct": 3.954,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 10.0,
+        "art_end_pct": 79.0,
+        "art_gain_pp": 69.0,
+        "inc_2010": 2.7299,
+        "inc_end": 0.5679,
+        "inc_pct_change": -79.2
+      },
+      {
+        "country": "Benin",
+        "iso3": "BEN",
+        "year_end": 2024,
+        "prev_2010_pct": 1.118,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 30.0,
+        "art_end_pct": 87.0,
+        "art_gain_pp": 57.0,
+        "inc_2010": 0.5423,
+        "inc_end": 0.1232,
+        "inc_pct_change": -77.3
+      },
+      {
+        "country": "Cameroon",
+        "iso3": "CMR",
+        "year_end": 2024,
+        "prev_2010_pct": 4.816,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 15.0,
+        "art_end_pct": 88.0,
+        "art_gain_pp": 73.0,
+        "inc_2010": 3.0289,
+        "inc_end": 0.695,
+        "inc_pct_change": -77.1
+      }
+    ],
+    "top_increasing_exceptions": [
+      {
+        "country": "Saudi Arabia",
+        "iso3": "SAU",
+        "year_end": 2024,
+        "prev_2010_pct": 0.04,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 39.0,
+        "art_end_pct": 93.0,
+        "art_gain_pp": 54.0,
+        "inc_2010": 0.0051,
+        "inc_end": 0.0648,
+        "inc_pct_change": 1178.2
+      },
+      {
+        "country": "Iraq",
+        "iso3": "IRQ",
+        "year_end": 2024,
+        "prev_2010_pct": 0.005,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 66.0,
+        "art_gain_pp": 46.0,
+        "inc_2010": 0.0039,
+        "inc_end": 0.0287,
+        "inc_pct_change": 631.8
+      },
+      {
+        "country": "Philippines",
+        "iso3": "PHL",
+        "year_end": 2024,
+        "prev_2010_pct": 0.037,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 5.0,
+        "art_end_pct": 40.0,
+        "art_gain_pp": 35.0,
+        "inc_2010": 0.0908,
+        "inc_end": 0.4775,
+        "inc_pct_change": 425.7
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "year_end": 2024,
+        "prev_2010_pct": 0.015,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 23.0,
+        "art_end_pct": 77.0,
+        "art_gain_pp": 54.0,
+        "inc_2010": 0.004,
+        "inc_end": 0.0191,
+        "inc_pct_change": 374.9
+      },
+      {
+        "country": "Maldives",
+        "iso3": "MDV",
+        "year_end": 2024,
+        "prev_2010_pct": 0.008,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 48.0,
+        "art_gain_pp": 39.0,
+        "inc_2010": 0.007,
+        "inc_end": 0.0201,
+        "inc_pct_change": 188.9
+      },
+      {
+        "country": "Madagascar",
+        "iso3": "MDG",
+        "year_end": 2024,
+        "prev_2010_pct": 0.206,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 1.0,
+        "art_end_pct": 29.0,
+        "art_gain_pp": 28.0,
+        "inc_2010": 0.3401,
+        "inc_end": 0.904,
+        "inc_pct_change": 165.8
+      },
+      {
+        "country": "Bahrain",
+        "iso3": "BHR",
+        "year_end": 2024,
+        "prev_2010_pct": 0.026,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 24.0,
+        "art_end_pct": 55.0,
+        "art_gain_pp": 31.0,
+        "inc_2010": 0.0253,
+        "inc_end": 0.0582,
+        "inc_pct_change": 130.3
+      },
+      {
+        "country": "North Macedonia",
+        "iso3": "MKD",
+        "year_end": 2024,
+        "prev_2010_pct": 0.015,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 22.0,
+        "art_end_pct": 59.0,
+        "art_gain_pp": 37.0,
+        "inc_2010": 0.0307,
+        "inc_end": 0.0671,
+        "inc_pct_change": 118.6
+      },
+      {
+        "country": "Egypt",
+        "iso3": "EGY",
+        "year_end": 2024,
+        "prev_2010_pct": 0.037,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 3.0,
+        "art_end_pct": 45.0,
+        "art_gain_pp": 42.0,
+        "inc_2010": 0.0475,
+        "inc_end": 0.0963,
+        "inc_pct_change": 102.6
+      },
+      {
+        "country": "Algeria",
+        "iso3": "DZA",
+        "year_end": 2024,
+        "prev_2010_pct": 0.044,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 21.0,
+        "art_end_pct": 68.0,
+        "art_gain_pp": 47.0,
+        "inc_2010": 0.0519,
+        "inc_end": 0.1,
+        "inc_pct_change": 92.7
+      },
+      {
+        "country": "Armenia",
+        "iso3": "ARM",
+        "year_end": 2024,
+        "prev_2010_pct": 0.095,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 14.0,
+        "art_end_pct": 52.0,
+        "art_gain_pp": 38.0,
+        "inc_2010": 0.2027,
+        "inc_end": 0.3815,
+        "inc_pct_change": 88.2
+      },
+      {
+        "country": "Montenegro",
+        "iso3": "MNE",
+        "year_end": 2024,
+        "prev_2010_pct": 0.049,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 28.0,
+        "art_end_pct": 61.0,
+        "art_gain_pp": 33.0,
+        "inc_2010": 0.0653,
+        "inc_end": 0.1149,
+        "inc_pct_change": 75.8
+      }
+    ],
+    "all_pairs": [
+      {
+        "country": "Angola",
+        "iso3": "AGO",
+        "year_end": 2024,
+        "prev_2010_pct": 1.738,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 48.0,
+        "art_gain_pp": 39.0,
+        "inc_2010": 1.6606,
+        "inc_end": 0.8864,
+        "inc_pct_change": -46.6
+      },
+      {
+        "country": "Albania",
+        "iso3": "ALB",
+        "year_end": 2024,
+        "prev_2010_pct": 0.035,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 61.0,
+        "art_gain_pp": 41.0,
+        "inc_2010": 0.0537,
+        "inc_end": 0.0722,
+        "inc_pct_change": 34.5
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "year_end": 2024,
+        "prev_2010_pct": 0.015,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 23.0,
+        "art_end_pct": 77.0,
+        "art_gain_pp": 54.0,
+        "inc_2010": 0.004,
+        "inc_end": 0.0191,
+        "inc_pct_change": 374.9
+      },
+      {
+        "country": "Argentina",
+        "iso3": "ARG",
+        "year_end": 2024,
+        "prev_2010_pct": 0.384,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 46.0,
+        "art_end_pct": 79.0,
+        "art_gain_pp": 33.0,
+        "inc_2010": 0.249,
+        "inc_end": 0.1974,
+        "inc_pct_change": -20.7
+      },
+      {
+        "country": "Armenia",
+        "iso3": "ARM",
+        "year_end": 2024,
+        "prev_2010_pct": 0.095,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 14.0,
+        "art_end_pct": 52.0,
+        "art_gain_pp": 38.0,
+        "inc_2010": 0.2027,
+        "inc_end": 0.3815,
+        "inc_pct_change": 88.2
+      },
+      {
+        "country": "Australia",
+        "iso3": "AUS",
+        "year_end": 2022,
+        "prev_2010_pct": 0.108,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 62.0,
+        "art_end_pct": 86.0,
+        "art_gain_pp": 24.0,
+        "inc_2010": 0.0843,
+        "inc_end": 0.0364,
+        "inc_pct_change": -56.8
+      },
+      {
+        "country": "Azerbaijan",
+        "iso3": "AZE",
+        "year_end": 2024,
+        "prev_2010_pct": 0.123,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 6.0,
+        "art_end_pct": 86.0,
+        "art_gain_pp": 80.0,
+        "inc_2010": 0.1278,
+        "inc_end": 0.0604,
+        "inc_pct_change": -52.7
+      },
+      {
+        "country": "Burundi",
+        "iso3": "BDI",
+        "year_end": 2024,
+        "prev_2010_pct": 1.637,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 23.0,
+        "art_end_pct": 93.0,
+        "art_gain_pp": 70.0,
+        "inc_2010": 0.7173,
+        "inc_end": 0.1402,
+        "inc_pct_change": -80.5
+      },
+      {
+        "country": "Benin",
+        "iso3": "BEN",
+        "year_end": 2024,
+        "prev_2010_pct": 1.118,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 30.0,
+        "art_end_pct": 87.0,
+        "art_gain_pp": 57.0,
+        "inc_2010": 0.5423,
+        "inc_end": 0.1232,
+        "inc_pct_change": -77.3
+      },
+      {
+        "country": "Burkina Faso",
+        "iso3": "BFA",
+        "year_end": 2024,
+        "prev_2010_pct": 1.016,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 29.0,
+        "art_end_pct": 82.0,
+        "art_gain_pp": 53.0,
+        "inc_2010": 0.3157,
+        "inc_end": 0.1767,
+        "inc_pct_change": -44.0
+      },
+      {
+        "country": "Bangladesh",
+        "iso3": "BGD",
+        "year_end": 2024,
+        "prev_2010_pct": 0.008,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 6.0,
+        "art_end_pct": 41.0,
+        "art_gain_pp": 35.0,
+        "inc_2010": 0.0104,
+        "inc_end": 0.0114,
+        "inc_pct_change": 9.7
+      },
+      {
+        "country": "Bulgaria",
+        "iso3": "BGR",
+        "year_end": 2024,
+        "prev_2010_pct": 0.053,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 19.0,
+        "art_end_pct": 62.0,
+        "art_gain_pp": 43.0,
+        "inc_2010": 0.0475,
+        "inc_end": 0.0764,
+        "inc_pct_change": 60.9
+      },
+      {
+        "country": "Bahrain",
+        "iso3": "BHR",
+        "year_end": 2024,
+        "prev_2010_pct": 0.026,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 24.0,
+        "art_end_pct": 55.0,
+        "art_gain_pp": 31.0,
+        "inc_2010": 0.0253,
+        "inc_end": 0.0582,
+        "inc_pct_change": 130.3
+      },
+      {
+        "country": "Bahamas",
+        "iso3": "BHS",
+        "year_end": 2024,
+        "prev_2010_pct": 1.768,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 30.0,
+        "art_end_pct": 74.0,
+        "art_gain_pp": 44.0,
+        "inc_2010": 0.6773,
+        "inc_end": 0.1934,
+        "inc_pct_change": -71.5
+      },
+      {
+        "country": "Belize",
+        "iso3": "BLZ",
+        "year_end": 2024,
+        "prev_2010_pct": 1.454,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 26.0,
+        "art_end_pct": 50.0,
+        "art_gain_pp": 24.0,
+        "inc_2010": 1.0667,
+        "inc_end": 0.7462,
+        "inc_pct_change": -30.0
+      },
+      {
+        "country": "Bolivia",
+        "iso3": "BOL",
+        "year_end": 2024,
+        "prev_2010_pct": 0.332,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 6.0,
+        "art_end_pct": 60.0,
+        "art_gain_pp": 54.0,
+        "inc_2010": 0.3487,
+        "inc_end": 0.2677,
+        "inc_pct_change": -23.2
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "year_end": 2024,
+        "prev_2010_pct": 0.384,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 50.0,
+        "art_end_pct": 73.0,
+        "art_gain_pp": 23.0,
+        "inc_2010": 0.4781,
+        "inc_end": 0.4674,
+        "inc_pct_change": -2.2
+      },
+      {
+        "country": "Barbados",
+        "iso3": "BRB",
+        "year_end": 2024,
+        "prev_2010_pct": 1.235,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 38.0,
+        "art_end_pct": 60.0,
+        "art_gain_pp": 22.0,
+        "inc_2010": 0.6802,
+        "inc_end": 0.5495,
+        "inc_pct_change": -19.2
+      },
+      {
+        "country": "Bhutan",
+        "iso3": "BTN",
+        "year_end": 2024,
+        "prev_2010_pct": 0.087,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 15.0,
+        "art_end_pct": 70.0,
+        "art_gain_pp": 55.0,
+        "inc_2010": 0.1121,
+        "inc_end": 0.151,
+        "inc_pct_change": 34.7
+      },
+      {
+        "country": "Botswana",
+        "iso3": "BWA",
+        "year_end": 2024,
+        "prev_2010_pct": 22.988,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 49.0,
+        "art_end_pct": 95.0,
+        "art_gain_pp": 46.0,
+        "inc_2010": 12.9033,
+        "inc_end": 3.0571,
+        "inc_pct_change": -76.3
+      },
+      {
+        "country": "Central African Republic",
+        "iso3": "CAF",
+        "year_end": 2024,
+        "prev_2010_pct": 4.857,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 11.0,
+        "art_end_pct": 66.0,
+        "art_gain_pp": 55.0,
+        "inc_2010": 3.3978,
+        "inc_end": 0.9528,
+        "inc_pct_change": -72.0
+      },
+      {
+        "country": "Canada",
+        "iso3": "CAN",
+        "year_end": 2022,
+        "prev_2010_pct": 0.176,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 46.0,
+        "art_end_pct": 76.0,
+        "art_gain_pp": 30.0,
+        "inc_2010": 0.1123,
+        "inc_end": 0.0942,
+        "inc_pct_change": -16.1
+      },
+      {
+        "country": "Switzerland",
+        "iso3": "CHE",
+        "year_end": 2023,
+        "prev_2010_pct": 0.241,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 70.0,
+        "art_end_pct": 90.0,
+        "art_gain_pp": 20.0,
+        "inc_2010": 0.0895,
+        "inc_end": 0.0735,
+        "inc_pct_change": -17.8
+      },
+      {
+        "country": "Chile",
+        "iso3": "CHL",
+        "year_end": 2024,
+        "prev_2010_pct": 0.332,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 40.0,
+        "art_end_pct": 71.0,
+        "art_gain_pp": 31.0,
+        "inc_2010": 0.3081,
+        "inc_end": 0.3755,
+        "inc_pct_change": 21.9
+      },
+      {
+        "country": "Cote d'Ivoire",
+        "iso3": "CIV",
+        "year_end": 2024,
+        "prev_2010_pct": 3.575,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 15.0,
+        "art_end_pct": 78.0,
+        "art_gain_pp": 63.0,
+        "inc_2010": 1.6367,
+        "inc_end": 0.4138,
+        "inc_pct_change": -74.7
+      },
+      {
+        "country": "Cameroon",
+        "iso3": "CMR",
+        "year_end": 2024,
+        "prev_2010_pct": 4.816,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 15.0,
+        "art_end_pct": 88.0,
+        "art_gain_pp": 73.0,
+        "inc_2010": 3.0289,
+        "inc_end": 0.695,
+        "inc_pct_change": -77.1
+      },
+      {
+        "country": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "year_end": 2024,
+        "prev_2010_pct": 1.298,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 7.0,
+        "art_end_pct": 71.0,
+        "art_gain_pp": 64.0,
+        "inc_2010": 0.838,
+        "inc_end": 0.2872,
+        "inc_pct_change": -65.7
+      },
+      {
+        "country": "Colombia",
+        "iso3": "COL",
+        "year_end": 2023,
+        "prev_2010_pct": 0.503,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 16.0,
+        "art_end_pct": 66.0,
+        "art_gain_pp": 50.0,
+        "inc_2010": 0.4509,
+        "inc_end": 0.4166,
+        "inc_pct_change": -7.6
+      },
+      {
+        "country": "Comoros",
+        "iso3": "COM",
+        "year_end": 2024,
+        "prev_2010_pct": 0.025,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 17.0,
+        "art_end_pct": 84.0,
+        "art_gain_pp": 67.0,
+        "inc_2010": 0.0247,
+        "inc_end": 0.0186,
+        "inc_pct_change": -24.8
+      },
+      {
+        "country": "Cape Verde",
+        "iso3": "CPV",
+        "year_end": 2024,
+        "prev_2010_pct": 0.699,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 32.0,
+        "art_end_pct": 80.0,
+        "art_gain_pp": 48.0,
+        "inc_2010": 0.6198,
+        "inc_end": 0.6751,
+        "inc_pct_change": 8.9
+      },
+      {
+        "country": "Costa Rica",
+        "iso3": "CRI",
+        "year_end": 2024,
+        "prev_2010_pct": 0.324,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 35.0,
+        "art_end_pct": 62.0,
+        "art_gain_pp": 27.0,
+        "inc_2010": 0.3664,
+        "inc_end": 0.4136,
+        "inc_pct_change": 12.9
+      },
+      {
+        "country": "Cuba",
+        "iso3": "CUB",
+        "year_end": 2024,
+        "prev_2010_pct": 0.329,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 27.0,
+        "art_end_pct": 68.0,
+        "art_gain_pp": 41.0,
+        "inc_2010": 0.3493,
+        "inc_end": 0.3529,
+        "inc_pct_change": 1.0
+      },
+      {
+        "country": "Germany",
+        "iso3": "DEU",
+        "year_end": 2023,
+        "prev_2010_pct": 0.116,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 70.0,
+        "art_end_pct": 93.0,
+        "art_gain_pp": 23.0,
+        "inc_2010": 0.0672,
+        "inc_end": 0.0603,
+        "inc_pct_change": -10.3
+      },
+      {
+        "country": "Denmark",
+        "iso3": "DNK",
+        "year_end": 2023,
+        "prev_2010_pct": 0.13,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 65.0,
+        "art_end_pct": 92.0,
+        "art_gain_pp": 27.0,
+        "inc_2010": 0.0587,
+        "inc_end": 0.0227,
+        "inc_pct_change": -61.4
+      },
+      {
+        "country": "Dominican Republic",
+        "iso3": "DOM",
+        "year_end": 2024,
+        "prev_2010_pct": 1.186,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 66.0,
+        "art_gain_pp": 46.0,
+        "inc_2010": 0.7392,
+        "inc_end": 0.574,
+        "inc_pct_change": -22.3
+      },
+      {
+        "country": "Algeria",
+        "iso3": "DZA",
+        "year_end": 2024,
+        "prev_2010_pct": 0.044,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 21.0,
+        "art_end_pct": 68.0,
+        "art_gain_pp": 47.0,
+        "inc_2010": 0.0519,
+        "inc_end": 0.1,
+        "inc_pct_change": 92.7
+      },
+      {
+        "country": "Ecuador",
+        "iso3": "ECU",
+        "year_end": 2024,
+        "prev_2010_pct": 0.398,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 82.0,
+        "art_gain_pp": 62.0,
+        "inc_2010": 0.3061,
+        "inc_end": 0.175,
+        "inc_pct_change": -42.8
+      },
+      {
+        "country": "Egypt",
+        "iso3": "EGY",
+        "year_end": 2024,
+        "prev_2010_pct": 0.037,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 3.0,
+        "art_end_pct": 45.0,
+        "art_gain_pp": 42.0,
+        "inc_2010": 0.0475,
+        "inc_end": 0.0963,
+        "inc_pct_change": 102.6
+      },
+      {
+        "country": "Eritrea",
+        "iso3": "ERI",
+        "year_end": 2024,
+        "prev_2010_pct": 1.04,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 26.0,
+        "art_end_pct": 72.0,
+        "art_gain_pp": 46.0,
+        "inc_2010": 0.2441,
+        "inc_end": 0.1819,
+        "inc_pct_change": -25.5
+      },
+      {
+        "country": "Spain",
+        "iso3": "ESP",
+        "year_end": 2022,
+        "prev_2010_pct": 0.434,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 65.0,
+        "art_end_pct": 90.0,
+        "art_gain_pp": 25.0,
+        "inc_2010": 0.1427,
+        "inc_end": 0.1432,
+        "inc_pct_change": 0.3
+      },
+      {
+        "country": "Estonia",
+        "iso3": "EST",
+        "year_end": 2022,
+        "prev_2010_pct": 0.754,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 34.0,
+        "art_end_pct": 69.0,
+        "art_gain_pp": 35.0,
+        "inc_2010": 0.3756,
+        "inc_end": 0.0983,
+        "inc_pct_change": -73.8
+      },
+      {
+        "country": "Ethiopia",
+        "iso3": "ETH",
+        "year_end": 2024,
+        "prev_2010_pct": 1.387,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 33.0,
+        "art_end_pct": 88.0,
+        "art_gain_pp": 55.0,
+        "inc_2010": 0.469,
+        "inc_end": 0.1156,
+        "inc_pct_change": -75.3
+      },
+      {
+        "country": "Gabon",
+        "iso3": "GAB",
+        "year_end": 2024,
+        "prev_2010_pct": 4.27,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 23.0,
+        "art_end_pct": 64.0,
+        "art_gain_pp": 41.0,
+        "inc_2010": 2.6766,
+        "inc_end": 0.9794,
+        "inc_pct_change": -63.4
+      },
+      {
+        "country": "Georgia",
+        "iso3": "GEO",
+        "year_end": 2024,
+        "prev_2010_pct": 0.109,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 32.0,
+        "art_end_pct": 72.0,
+        "art_gain_pp": 40.0,
+        "inc_2010": 0.2136,
+        "inc_end": 0.2973,
+        "inc_pct_change": 39.2
+      },
+      {
+        "country": "Ghana",
+        "iso3": "GHA",
+        "year_end": 2024,
+        "prev_2010_pct": 1.94,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 13.0,
+        "art_end_pct": 47.0,
+        "art_gain_pp": 34.0,
+        "inc_2010": 1.3744,
+        "inc_end": 0.7902,
+        "inc_pct_change": -42.5
+      },
+      {
+        "country": "Guinea",
+        "iso3": "GIN",
+        "year_end": 2024,
+        "prev_2010_pct": 1.732,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 19.0,
+        "art_end_pct": 74.0,
+        "art_gain_pp": 55.0,
+        "inc_2010": 1.4831,
+        "inc_end": 0.4778,
+        "inc_pct_change": -67.8
+      },
+      {
+        "country": "Gambia",
+        "iso3": "GMB",
+        "year_end": 2024,
+        "prev_2010_pct": 1.983,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 44.0,
+        "art_gain_pp": 35.0,
+        "inc_2010": 2.044,
+        "inc_end": 0.6543,
+        "inc_pct_change": -68.0
+      },
+      {
+        "country": "Guinea-Bissau",
+        "iso3": "GNB",
+        "year_end": 2024,
+        "prev_2010_pct": 3.954,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 10.0,
+        "art_end_pct": 79.0,
+        "art_gain_pp": 69.0,
+        "inc_2010": 2.7299,
+        "inc_end": 0.5679,
+        "inc_pct_change": -79.2
+      },
+      {
+        "country": "Guatemala",
+        "iso3": "GTM",
+        "year_end": 2024,
+        "prev_2010_pct": 0.32,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 44.0,
+        "art_end_pct": 78.0,
+        "art_gain_pp": 34.0,
+        "inc_2010": 0.1156,
+        "inc_end": 0.1291,
+        "inc_pct_change": 11.7
+      },
+      {
+        "country": "Guyana",
+        "iso3": "GUY",
+        "year_end": 2024,
+        "prev_2010_pct": 1.362,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 46.0,
+        "art_end_pct": 69.0,
+        "art_gain_pp": 23.0,
+        "inc_2010": 1.0489,
+        "inc_end": 1.1812,
+        "inc_pct_change": 12.6
+      },
+      {
+        "country": "Honduras",
+        "iso3": "HND",
+        "year_end": 2024,
+        "prev_2010_pct": 0.393,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 33.0,
+        "art_end_pct": 74.0,
+        "art_gain_pp": 41.0,
+        "inc_2010": 0.0717,
+        "inc_end": 0.0584,
+        "inc_pct_change": -18.6
+      },
+      {
+        "country": "Croatia",
+        "iso3": "HRV",
+        "year_end": 2024,
+        "prev_2010_pct": 0.042,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 43.0,
+        "art_end_pct": 85.0,
+        "art_gain_pp": 42.0,
+        "inc_2010": 0.0411,
+        "inc_end": 0.0239,
+        "inc_pct_change": -41.8
+      },
+      {
+        "country": "Haiti",
+        "iso3": "HTI",
+        "year_end": 2024,
+        "prev_2010_pct": 1.825,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 13.0,
+        "art_end_pct": 87.0,
+        "art_gain_pp": 74.0,
+        "inc_2010": 1.2742,
+        "inc_end": 0.7002,
+        "inc_pct_change": -45.1
+      },
+      {
+        "country": "Indonesia",
+        "iso3": "IDN",
+        "year_end": 2024,
+        "prev_2010_pct": 0.299,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 5.0,
+        "art_end_pct": 41.0,
+        "art_gain_pp": 36.0,
+        "inc_2010": 0.3404,
+        "inc_end": 0.1532,
+        "inc_pct_change": -55.0
+      },
+      {
+        "country": "Ireland",
+        "iso3": "IRL",
+        "year_end": 2024,
+        "prev_2010_pct": 0.165,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 61.0,
+        "art_end_pct": 98.0,
+        "art_gain_pp": 37.0,
+        "inc_2010": 0.1244,
+        "inc_end": 0.0659,
+        "inc_pct_change": -47.0
+      },
+      {
+        "country": "Iraq",
+        "iso3": "IRQ",
+        "year_end": 2024,
+        "prev_2010_pct": 0.005,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 66.0,
+        "art_gain_pp": 46.0,
+        "inc_2010": 0.0039,
+        "inc_end": 0.0287,
+        "inc_pct_change": 631.8
+      },
+      {
+        "country": "Iceland",
+        "iso3": "ISL",
+        "year_end": 2024,
+        "prev_2010_pct": 0.098,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 66.0,
+        "art_end_pct": 88.0,
+        "art_gain_pp": 22.0,
+        "inc_2010": 0.077,
+        "inc_end": 0.0847,
+        "inc_pct_change": 10.0
+      },
+      {
+        "country": "Italy",
+        "iso3": "ITA",
+        "year_end": 2023,
+        "prev_2010_pct": 0.268,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 66.0,
+        "art_end_pct": 86.0,
+        "art_gain_pp": 20.0,
+        "inc_2010": 0.1475,
+        "inc_end": 0.1479,
+        "inc_pct_change": 0.3
+      },
+      {
+        "country": "Jamaica",
+        "iso3": "JAM",
+        "year_end": 2024,
+        "prev_2010_pct": 1.494,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 54.0,
+        "art_gain_pp": 34.0,
+        "inc_2010": 0.9306,
+        "inc_end": 0.5665,
+        "inc_pct_change": -39.1
+      },
+      {
+        "country": "Jordan",
+        "iso3": "JOR",
+        "year_end": 2024,
+        "prev_2010_pct": 0.007,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 33.0,
+        "art_end_pct": 64.0,
+        "art_gain_pp": 31.0,
+        "inc_2010": 0.0062,
+        "inc_end": 0.0063,
+        "inc_pct_change": 1.3
+      },
+      {
+        "country": "Kazakhstan",
+        "iso3": "KAZ",
+        "year_end": 2024,
+        "prev_2010_pct": 0.147,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 8.0,
+        "art_end_pct": 74.0,
+        "art_gain_pp": 66.0,
+        "inc_2010": 0.2313,
+        "inc_end": 0.2123,
+        "inc_pct_change": -8.2
+      },
+      {
+        "country": "Kenya",
+        "iso3": "KEN",
+        "year_end": 2024,
+        "prev_2010_pct": 5.451,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 31.0,
+        "art_end_pct": 87.0,
+        "art_gain_pp": 56.0,
+        "inc_2010": 2.5863,
+        "inc_end": 0.5258,
+        "inc_pct_change": -79.7
+      },
+      {
+        "country": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "year_end": 2024,
+        "prev_2010_pct": 0.122,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 53.0,
+        "art_gain_pp": 44.0,
+        "inc_2010": 0.2187,
+        "inc_end": 0.2326,
+        "inc_pct_change": 6.4
+      },
+      {
+        "country": "Cambodia",
+        "iso3": "KHM",
+        "year_end": 2024,
+        "prev_2010_pct": 0.872,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 50.0,
+        "art_end_pct": 92.0,
+        "art_gain_pp": 42.0,
+        "inc_2010": 0.2436,
+        "inc_end": 0.1316,
+        "inc_pct_change": -46.0
+      },
+      {
+        "country": "Laos",
+        "iso3": "LAO",
+        "year_end": 2024,
+        "prev_2010_pct": 0.257,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 18.0,
+        "art_end_pct": 64.0,
+        "art_gain_pp": 46.0,
+        "inc_2010": 0.2874,
+        "inc_end": 0.2722,
+        "inc_pct_change": -5.3
+      },
+      {
+        "country": "Sri Lanka",
+        "iso3": "LKA",
+        "year_end": 2024,
+        "prev_2010_pct": 0.03,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 7.0,
+        "art_end_pct": 71.0,
+        "art_gain_pp": 64.0,
+        "inc_2010": 0.0222,
+        "inc_end": 0.0332,
+        "inc_pct_change": 49.5
+      },
+      {
+        "country": "Lesotho",
+        "iso3": "LSO",
+        "year_end": 2024,
+        "prev_2010_pct": 24.777,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 33.0,
+        "art_end_pct": 94.0,
+        "art_gain_pp": 61.0,
+        "inc_2010": 22.8881,
+        "inc_end": 3.0871,
+        "inc_pct_change": -86.5
+      },
+      {
+        "country": "Lithuania",
+        "iso3": "LTU",
+        "year_end": 2024,
+        "prev_2010_pct": 0.122,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 8.0,
+        "art_end_pct": 52.0,
+        "art_gain_pp": 44.0,
+        "inc_2010": 0.1456,
+        "inc_end": 0.1164,
+        "inc_pct_change": -20.1
+      },
+      {
+        "country": "Luxembourg",
+        "iso3": "LUX",
+        "year_end": 2024,
+        "prev_2010_pct": 0.211,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 53.0,
+        "art_end_pct": 84.0,
+        "art_gain_pp": 31.0,
+        "inc_2010": 0.1666,
+        "inc_end": 0.1373,
+        "inc_pct_change": -17.6
+      },
+      {
+        "country": "Latvia",
+        "iso3": "LVA",
+        "year_end": 2024,
+        "prev_2010_pct": 0.524,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 52.0,
+        "art_gain_pp": 43.0,
+        "inc_2010": 0.4901,
+        "inc_end": 0.1864,
+        "inc_pct_change": -62.0
+      },
+      {
+        "country": "Morocco",
+        "iso3": "MAR",
+        "year_end": 2024,
+        "prev_2010_pct": 0.082,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 16.0,
+        "art_end_pct": 76.0,
+        "art_gain_pp": 60.0,
+        "inc_2010": 0.0721,
+        "inc_end": 0.0441,
+        "inc_pct_change": -38.8
+      },
+      {
+        "country": "Moldova",
+        "iso3": "MDA",
+        "year_end": 2024,
+        "prev_2010_pct": 0.825,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 7.0,
+        "art_end_pct": 53.0,
+        "art_gain_pp": 46.0,
+        "inc_2010": 0.8751,
+        "inc_end": 0.4773,
+        "inc_pct_change": -45.5
+      },
+      {
+        "country": "Madagascar",
+        "iso3": "MDG",
+        "year_end": 2024,
+        "prev_2010_pct": 0.206,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 1.0,
+        "art_end_pct": 29.0,
+        "art_gain_pp": 28.0,
+        "inc_2010": 0.3401,
+        "inc_end": 0.904,
+        "inc_pct_change": 165.8
+      },
+      {
+        "country": "Maldives",
+        "iso3": "MDV",
+        "year_end": 2024,
+        "prev_2010_pct": 0.008,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 48.0,
+        "art_gain_pp": 39.0,
+        "inc_2010": 0.007,
+        "inc_end": 0.0201,
+        "inc_pct_change": 188.9
+      },
+      {
+        "country": "Mexico",
+        "iso3": "MEX",
+        "year_end": 2024,
+        "prev_2010_pct": 0.308,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 31.0,
+        "art_end_pct": 65.0,
+        "art_gain_pp": 34.0,
+        "inc_2010": 0.2802,
+        "inc_end": 0.3002,
+        "inc_pct_change": 7.1
+      },
+      {
+        "country": "North Macedonia",
+        "iso3": "MKD",
+        "year_end": 2024,
+        "prev_2010_pct": 0.015,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 22.0,
+        "art_end_pct": 59.0,
+        "art_gain_pp": 37.0,
+        "inc_2010": 0.0307,
+        "inc_end": 0.0671,
+        "inc_pct_change": 118.6
+      },
+      {
+        "country": "Mali",
+        "iso3": "MLI",
+        "year_end": 2024,
+        "prev_2010_pct": 1.338,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 21.0,
+        "art_end_pct": 68.0,
+        "art_gain_pp": 47.0,
+        "inc_2010": 0.8383,
+        "inc_end": 0.2483,
+        "inc_pct_change": -70.4
+      },
+      {
+        "country": "Malta",
+        "iso3": "MLT",
+        "year_end": 2024,
+        "prev_2010_pct": 0.164,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 33.0,
+        "art_end_pct": 69.0,
+        "art_gain_pp": 36.0,
+        "inc_2010": 0.1618,
+        "inc_end": 0.1786,
+        "inc_pct_change": 10.4
+      },
+      {
+        "country": "Myanmar",
+        "iso3": "MMR",
+        "year_end": 2024,
+        "prev_2010_pct": 0.876,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 12.0,
+        "art_end_pct": 75.0,
+        "art_gain_pp": 63.0,
+        "inc_2010": 0.6064,
+        "inc_end": 0.334,
+        "inc_pct_change": -44.9
+      },
+      {
+        "country": "Montenegro",
+        "iso3": "MNE",
+        "year_end": 2024,
+        "prev_2010_pct": 0.049,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 28.0,
+        "art_end_pct": 61.0,
+        "art_gain_pp": 33.0,
+        "inc_2010": 0.0653,
+        "inc_end": 0.1149,
+        "inc_pct_change": 75.8
+      },
+      {
+        "country": "Mongolia",
+        "iso3": "MNG",
+        "year_end": 2024,
+        "prev_2010_pct": 0.022,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 6.0,
+        "art_end_pct": 41.0,
+        "art_gain_pp": 35.0,
+        "inc_2010": 0.0289,
+        "inc_end": 0.0266,
+        "inc_pct_change": -8.0
+      },
+      {
+        "country": "Mozambique",
+        "iso3": "MOZ",
+        "year_end": 2024,
+        "prev_2010_pct": 12.032,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 14.0,
+        "art_end_pct": 82.0,
+        "art_gain_pp": 68.0,
+        "inc_2010": 13.0691,
+        "inc_end": 4.9103,
+        "inc_pct_change": -62.4
+      },
+      {
+        "country": "Mauritania",
+        "iso3": "MRT",
+        "year_end": 2024,
+        "prev_2010_pct": 0.485,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 17.0,
+        "art_end_pct": 76.0,
+        "art_gain_pp": 59.0,
+        "inc_2010": 0.1128,
+        "inc_end": 0.0534,
+        "inc_pct_change": -52.6
+      },
+      {
+        "country": "Malawi",
+        "iso3": "MWI",
+        "year_end": 2024,
+        "prev_2010_pct": 10.658,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 27.0,
+        "art_end_pct": 90.0,
+        "art_gain_pp": 63.0,
+        "inc_2010": 6.6699,
+        "inc_end": 0.9153,
+        "inc_pct_change": -86.3
+      },
+      {
+        "country": "Malaysia",
+        "iso3": "MYS",
+        "year_end": 2024,
+        "prev_2010_pct": 0.379,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 18.0,
+        "art_end_pct": 60.0,
+        "art_gain_pp": 42.0,
+        "inc_2010": 0.3316,
+        "inc_end": 0.1253,
+        "inc_pct_change": -62.2
+      },
+      {
+        "country": "Namibia",
+        "iso3": "NAM",
+        "year_end": 2024,
+        "prev_2010_pct": 13.121,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 41.0,
+        "art_end_pct": 95.0,
+        "art_gain_pp": 54.0,
+        "inc_2010": 8.9894,
+        "inc_end": 2.6405,
+        "inc_pct_change": -70.6
+      },
+      {
+        "country": "Niger",
+        "iso3": "NER",
+        "year_end": 2024,
+        "prev_2010_pct": 0.374,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 19.0,
+        "art_end_pct": 66.0,
+        "art_gain_pp": 47.0,
+        "inc_2010": 0.1308,
+        "inc_end": 0.0594,
+        "inc_pct_change": -54.6
+      },
+      {
+        "country": "Nigeria",
+        "iso3": "NGA",
+        "year_end": 2024,
+        "prev_2010_pct": 1.953,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 18.0,
+        "art_end_pct": 83.0,
+        "art_gain_pp": 65.0,
+        "inc_2010": 1.3644,
+        "inc_end": 0.2594,
+        "inc_pct_change": -81.0
+      },
+      {
+        "country": "Netherlands",
+        "iso3": "NLD",
+        "year_end": 2023,
+        "prev_2010_pct": 0.178,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 65.0,
+        "art_end_pct": 89.0,
+        "art_gain_pp": 24.0,
+        "inc_2010": 0.1052,
+        "inc_end": 0.0358,
+        "inc_pct_change": -66.0
+      },
+      {
+        "country": "Nepal",
+        "iso3": "NPL",
+        "year_end": 2024,
+        "prev_2010_pct": 0.255,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 12.0,
+        "art_end_pct": 77.0,
+        "art_gain_pp": 65.0,
+        "inc_2010": 0.1604,
+        "inc_end": 0.0341,
+        "inc_pct_change": -78.8
+      },
+      {
+        "country": "New Zealand",
+        "iso3": "NZL",
+        "year_end": 2024,
+        "prev_2010_pct": 0.081,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 53.0,
+        "art_end_pct": 84.0,
+        "art_gain_pp": 31.0,
+        "inc_2010": 0.0691,
+        "inc_end": 0.0249,
+        "inc_pct_change": -63.9
+      },
+      {
+        "country": "Oman",
+        "iso3": "OMN",
+        "year_end": 2024,
+        "prev_2010_pct": 0.071,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 36.0,
+        "art_end_pct": 68.0,
+        "art_gain_pp": 32.0,
+        "inc_2010": 0.0539,
+        "inc_end": 0.0364,
+        "inc_pct_change": -32.4
+      },
+      {
+        "country": "Panama",
+        "iso3": "PAN",
+        "year_end": 2024,
+        "prev_2010_pct": 0.918,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 29.0,
+        "art_end_pct": 67.0,
+        "art_gain_pp": 38.0,
+        "inc_2010": 0.6374,
+        "inc_end": 0.6317,
+        "inc_pct_change": -0.9
+      },
+      {
+        "country": "Peru",
+        "iso3": "PER",
+        "year_end": 2024,
+        "prev_2010_pct": 0.345,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 30.0,
+        "art_end_pct": 80.0,
+        "art_gain_pp": 50.0,
+        "inc_2010": 0.2549,
+        "inc_end": 0.3297,
+        "inc_pct_change": 29.4
+      },
+      {
+        "country": "Philippines",
+        "iso3": "PHL",
+        "year_end": 2024,
+        "prev_2010_pct": 0.037,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 5.0,
+        "art_end_pct": 40.0,
+        "art_gain_pp": 35.0,
+        "inc_2010": 0.0908,
+        "inc_end": 0.4775,
+        "inc_pct_change": 425.7
+      },
+      {
+        "country": "Papua New Guinea",
+        "iso3": "PNG",
+        "year_end": 2024,
+        "prev_2010_pct": 1.02,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 14.0,
+        "art_end_pct": 46.0,
+        "art_gain_pp": 32.0,
+        "inc_2010": 0.9835,
+        "inc_end": 1.3769,
+        "inc_pct_change": 40.0
+      },
+      {
+        "country": "Paraguay",
+        "iso3": "PRY",
+        "year_end": 2024,
+        "prev_2010_pct": 0.33,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 26.0,
+        "art_end_pct": 58.0,
+        "art_gain_pp": 32.0,
+        "inc_2010": 0.3687,
+        "inc_end": 0.3036,
+        "inc_pct_change": -17.7
+      },
+      {
+        "country": "Romania",
+        "iso3": "ROU",
+        "year_end": 2024,
+        "prev_2010_pct": 0.124,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 52.0,
+        "art_end_pct": 89.0,
+        "art_gain_pp": 37.0,
+        "inc_2010": 0.0569,
+        "inc_end": 0.0432,
+        "inc_pct_change": -24.0
+      },
+      {
+        "country": "Rwanda",
+        "iso3": "RWA",
+        "year_end": 2024,
+        "prev_2010_pct": 3.67,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 37.0,
+        "art_end_pct": 96.0,
+        "art_gain_pp": 59.0,
+        "inc_2010": 1.7839,
+        "inc_end": 0.2897,
+        "inc_pct_change": -83.8
+      },
+      {
+        "country": "Saudi Arabia",
+        "iso3": "SAU",
+        "year_end": 2024,
+        "prev_2010_pct": 0.04,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 39.0,
+        "art_end_pct": 93.0,
+        "art_gain_pp": 54.0,
+        "inc_2010": 0.0051,
+        "inc_end": 0.0648,
+        "inc_pct_change": 1178.2
+      },
+      {
+        "country": "Senegal",
+        "iso3": "SEN",
+        "year_end": 2024,
+        "prev_2010_pct": 0.536,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 28.0,
+        "art_end_pct": 79.0,
+        "art_gain_pp": 51.0,
+        "inc_2010": 0.2554,
+        "inc_end": 0.2803,
+        "inc_pct_change": 9.7
+      },
+      {
+        "country": "Singapore",
+        "iso3": "SGP",
+        "year_end": 2023,
+        "prev_2010_pct": 0.099,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 50.0,
+        "art_end_pct": 86.0,
+        "art_gain_pp": 36.0,
+        "inc_2010": 0.1386,
+        "inc_end": 0.0487,
+        "inc_pct_change": -64.8
+      },
+      {
+        "country": "Sierra Leone",
+        "iso3": "SLE",
+        "year_end": 2024,
+        "prev_2010_pct": 1.619,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 86.0,
+        "art_gain_pp": 77.0,
+        "inc_2010": 1.3574,
+        "inc_end": 0.3766,
+        "inc_pct_change": -72.3
+      },
+      {
+        "country": "El Salvador",
+        "iso3": "SLV",
+        "year_end": 2024,
+        "prev_2010_pct": 0.546,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 43.0,
+        "art_end_pct": 76.0,
+        "art_gain_pp": 33.0,
+        "inc_2010": 0.1968,
+        "inc_end": 0.2565,
+        "inc_pct_change": 30.3
+      },
+      {
+        "country": "Somalia",
+        "iso3": "SOM",
+        "year_end": 2022,
+        "prev_2010_pct": 0.147,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 8.0,
+        "art_end_pct": 49.0,
+        "art_gain_pp": 41.0,
+        "inc_2010": 0.0832,
+        "inc_end": 0.0273,
+        "inc_pct_change": -67.2
+      },
+      {
+        "country": "Serbia",
+        "iso3": "SRB",
+        "year_end": 2024,
+        "prev_2010_pct": 0.048,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 44.0,
+        "art_end_pct": 65.0,
+        "art_gain_pp": 21.0,
+        "inc_2010": 0.0479,
+        "inc_end": 0.0647,
+        "inc_pct_change": 35.1
+      },
+      {
+        "country": "South Sudan",
+        "iso3": "SSD",
+        "year_end": 2024,
+        "prev_2010_pct": 2.173,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 1.0,
+        "art_end_pct": 50.0,
+        "art_gain_pp": 49.0,
+        "inc_2010": 1.7674,
+        "inc_end": 0.795,
+        "inc_pct_change": -55.0
+      },
+      {
+        "country": "Suriname",
+        "iso3": "SUR",
+        "year_end": 2024,
+        "prev_2010_pct": 1.533,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 49.0,
+        "art_gain_pp": 29.0,
+        "inc_2010": 1.2601,
+        "inc_end": 1.0994,
+        "inc_pct_change": -12.7
+      },
+      {
+        "country": "Slovenia",
+        "iso3": "SVN",
+        "year_end": 2024,
+        "prev_2010_pct": 0.038,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 60.0,
+        "art_end_pct": 86.0,
+        "art_gain_pp": 26.0,
+        "inc_2010": 0.0413,
+        "inc_end": 0.0329,
+        "inc_pct_change": -20.3
+      },
+      {
+        "country": "Eswatini",
+        "iso3": "SWZ",
+        "year_end": 2024,
+        "prev_2010_pct": 28.037,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 31.0,
+        "art_end_pct": 94.0,
+        "art_gain_pp": 63.0,
+        "inc_2010": 28.9877,
+        "inc_end": 7.4899,
+        "inc_pct_change": -74.2
+      },
+      {
+        "country": "Syria",
+        "iso3": "SYR",
+        "year_end": 2024,
+        "prev_2010_pct": 0.004,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 55.0,
+        "art_gain_pp": 46.0,
+        "inc_2010": 0.005,
+        "inc_end": 0.0035,
+        "inc_pct_change": -30.5
+      },
+      {
+        "country": "Chad",
+        "iso3": "TCD",
+        "year_end": 2024,
+        "prev_2010_pct": 1.723,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 16.0,
+        "art_end_pct": 65.0,
+        "art_gain_pp": 49.0,
+        "inc_2010": 0.9801,
+        "inc_end": 0.3024,
+        "inc_pct_change": -69.2
+      },
+      {
+        "country": "Togo",
+        "iso3": "TGO",
+        "year_end": 2024,
+        "prev_2010_pct": 2.738,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 22.0,
+        "art_end_pct": 92.0,
+        "art_gain_pp": 70.0,
+        "inc_2010": 1.4863,
+        "inc_end": 0.5758,
+        "inc_pct_change": -61.3
+      },
+      {
+        "country": "Thailand",
+        "iso3": "THA",
+        "year_end": 2024,
+        "prev_2010_pct": 1.646,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 32.0,
+        "art_end_pct": 88.0,
+        "art_gain_pp": 56.0,
+        "inc_2010": 0.4583,
+        "inc_end": 0.2295,
+        "inc_pct_change": -49.9
+      },
+      {
+        "country": "Tajikistan",
+        "iso3": "TJK",
+        "year_end": 2024,
+        "prev_2010_pct": 0.186,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 5.0,
+        "art_end_pct": 81.0,
+        "art_gain_pp": 76.0,
+        "inc_2010": 0.2272,
+        "inc_end": 0.0578,
+        "inc_pct_change": -74.6
+      },
+      {
+        "country": "East Timor",
+        "iso3": "TLS",
+        "year_end": 2024,
+        "prev_2010_pct": 0.149,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 6.0,
+        "art_end_pct": 61.0,
+        "art_gain_pp": 55.0,
+        "inc_2010": 0.1872,
+        "inc_end": 0.1904,
+        "inc_pct_change": 1.7
+      },
+      {
+        "country": "Tunisia",
+        "iso3": "TUN",
+        "year_end": 2024,
+        "prev_2010_pct": 0.066,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 9.0,
+        "art_end_pct": 29.0,
+        "art_gain_pp": 20.0,
+        "inc_2010": 0.0733,
+        "inc_end": 0.1006,
+        "inc_pct_change": 37.2
+      },
+      {
+        "country": "Tanzania",
+        "iso3": "TZA",
+        "year_end": 2024,
+        "prev_2010_pct": 4.594,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 87.0,
+        "art_gain_pp": 67.0,
+        "inc_2010": 3.3941,
+        "inc_end": 1.1329,
+        "inc_pct_change": -66.6
+      },
+      {
+        "country": "Uganda",
+        "iso3": "UGA",
+        "year_end": 2024,
+        "prev_2010_pct": 7.18,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 20.0,
+        "art_end_pct": 85.0,
+        "art_gain_pp": 65.0,
+        "inc_2010": 6.0442,
+        "inc_end": 1.4212,
+        "inc_pct_change": -76.5
+      },
+      {
+        "country": "Vietnam",
+        "iso3": "VNM",
+        "year_end": 2024,
+        "prev_2010_pct": 0.387,
+        "epidemic_type": "intermediate_0.2_to_1pct",
+        "art_2010_pct": 26.0,
+        "art_end_pct": 74.0,
+        "art_gain_pp": 48.0,
+        "inc_2010": 0.2708,
+        "inc_end": 0.1137,
+        "inc_pct_change": -58.0
+      },
+      {
+        "country": "Yemen",
+        "iso3": "YEM",
+        "year_end": 2024,
+        "prev_2010_pct": 0.049,
+        "epidemic_type": "concentrated_lt_0.2pct",
+        "art_2010_pct": 7.0,
+        "art_end_pct": 29.0,
+        "art_gain_pp": 22.0,
+        "inc_2010": 0.0555,
+        "inc_end": 0.0671,
+        "inc_pct_change": 20.9
+      },
+      {
+        "country": "South Africa",
+        "iso3": "ZAF",
+        "year_end": 2024,
+        "prev_2010_pct": 17.39,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 25.0,
+        "art_end_pct": 81.0,
+        "art_gain_pp": 56.0,
+        "inc_2010": 13.5167,
+        "inc_end": 5.245,
+        "inc_pct_change": -61.2
+      },
+      {
+        "country": "Zambia",
+        "iso3": "ZMB",
+        "year_end": 2024,
+        "prev_2010_pct": 11.675,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 37.0,
+        "art_end_pct": 94.0,
+        "art_gain_pp": 57.0,
+        "inc_2010": 8.5875,
+        "inc_end": 2.7551,
+        "inc_pct_change": -67.9
+      },
+      {
+        "country": "Zimbabwe",
+        "iso3": "ZWE",
+        "year_end": 2024,
+        "prev_2010_pct": 16.316,
+        "epidemic_type": "generalized_ge_1pct",
+        "art_2010_pct": 26.0,
+        "art_end_pct": 95.0,
+        "art_gain_pp": 69.0,
+        "inc_2010": 10.1262,
+        "inc_end": 1.4385,
+        "inc_pct_change": -85.8
+      }
+    ]
+  },
+  "test3_flagship_african_trajectories": {
+    "South Africa": [
+      {
+        "year": 2000,
+        "art_pct": 0.0,
+        "inc_per_1k": 21.884
+      },
+      {
+        "year": 2001,
+        "art_pct": 0.0,
+        "inc_per_1k": 20.675
+      },
+      {
+        "year": 2002,
+        "art_pct": 1.0,
+        "inc_per_1k": 19.47
+      },
+      {
+        "year": 2003,
+        "art_pct": 1.0,
+        "inc_per_1k": 18.382
+      },
+      {
+        "year": 2004,
+        "art_pct": 2.0,
+        "inc_per_1k": 17.496
+      },
+      {
+        "year": 2005,
+        "art_pct": 4.0,
+        "inc_per_1k": 16.712
+      },
+      {
+        "year": 2006,
+        "art_pct": 6.0,
+        "inc_per_1k": 16.122
+      },
+      {
+        "year": 2007,
+        "art_pct": 10.0,
+        "inc_per_1k": 15.395
+      },
+      {
+        "year": 2008,
+        "art_pct": 14.0,
+        "inc_per_1k": 14.805
+      },
+      {
+        "year": 2009,
+        "art_pct": 19.0,
+        "inc_per_1k": 14.211
+      },
+      {
+        "year": 2010,
+        "art_pct": 25.0,
+        "inc_per_1k": 13.517
+      },
+      {
+        "year": 2011,
+        "art_pct": 33.0,
+        "inc_per_1k": 12.723
+      },
+      {
+        "year": 2012,
+        "art_pct": 40.0,
+        "inc_per_1k": 12.008
+      },
+      {
+        "year": 2013,
+        "art_pct": 45.0,
+        "inc_per_1k": 11.323
+      },
+      {
+        "year": 2014,
+        "art_pct": 49.0,
+        "inc_per_1k": 10.632
+      },
+      {
+        "year": 2015,
+        "art_pct": 54.0,
+        "inc_per_1k": 10.134
+      },
+      {
+        "year": 2016,
+        "art_pct": 60.0,
+        "inc_per_1k": 9.339
+      },
+      {
+        "year": 2017,
+        "art_pct": 66.0,
+        "inc_per_1k": 8.441
+      },
+      {
+        "year": 2018,
+        "art_pct": 70.0,
+        "inc_per_1k": 7.843
+      },
+      {
+        "year": 2019,
+        "art_pct": 73.0,
+        "inc_per_1k": 7.242
+      },
+      {
+        "year": 2020,
+        "art_pct": 75.0,
+        "inc_per_1k": 6.738
+      },
+      {
+        "year": 2021,
+        "art_pct": 77.0,
+        "inc_per_1k": 6.34
+      },
+      {
+        "year": 2022,
+        "art_pct": 78.0,
+        "inc_per_1k": 5.941
+      },
+      {
+        "year": 2023,
+        "art_pct": 79.0,
+        "inc_per_1k": 5.542
+      },
+      {
+        "year": 2024,
+        "art_pct": 81.0,
+        "inc_per_1k": 5.245
+      }
+    ],
+    "Eswatini": [
+      {
+        "year": 2000,
+        "art_pct": 0.0,
+        "inc_per_1k": 44.061
+      },
+      {
+        "year": 2001,
+        "art_pct": 1.0,
+        "inc_per_1k": 41.395
+      },
+      {
+        "year": 2002,
+        "art_pct": 1.0,
+        "inc_per_1k": 38.978
+      },
+      {
+        "year": 2003,
+        "art_pct": 2.0,
+        "inc_per_1k": 37.539
+      },
+      {
+        "year": 2004,
+        "art_pct": 3.0,
+        "inc_per_1k": 36.506
+      },
+      {
+        "year": 2005,
+        "art_pct": 6.0,
+        "inc_per_1k": 34.089
+      },
+      {
+        "year": 2006,
+        "art_pct": 10.0,
+        "inc_per_1k": 33.641
+      },
+      {
+        "year": 2007,
+        "art_pct": 13.0,
+        "inc_per_1k": 32.734
+      },
+      {
+        "year": 2008,
+        "art_pct": 17.0,
+        "inc_per_1k": 32.101
+      },
+      {
+        "year": 2009,
+        "art_pct": 22.0,
+        "inc_per_1k": 31.123
+      },
+      {
+        "year": 2010,
+        "art_pct": 31.0,
+        "inc_per_1k": 28.988
+      },
+      {
+        "year": 2011,
+        "art_pct": 34.0,
+        "inc_per_1k": 29.124
+      },
+      {
+        "year": 2012,
+        "art_pct": 38.0,
+        "inc_per_1k": 28.611
+      },
+      {
+        "year": 2013,
+        "art_pct": 43.0,
+        "inc_per_1k": 28.237
+      },
+      {
+        "year": 2014,
+        "art_pct": 52.0,
+        "inc_per_1k": 26.404
+      },
+      {
+        "year": 2015,
+        "art_pct": 67.0,
+        "inc_per_1k": 21.865
+      },
+      {
+        "year": 2016,
+        "art_pct": 77.0,
+        "inc_per_1k": 17.408
+      },
+      {
+        "year": 2017,
+        "art_pct": 78.0,
+        "inc_per_1k": 14.554
+      },
+      {
+        "year": 2018,
+        "art_pct": 78.0,
+        "inc_per_1k": 14.062
+      },
+      {
+        "year": 2019,
+        "art_pct": 84.0,
+        "inc_per_1k": 12.68
+      },
+      {
+        "year": 2020,
+        "art_pct": 90.0,
+        "inc_per_1k": 10.223
+      },
+      {
+        "year": 2021,
+        "art_pct": 88.0,
+        "inc_per_1k": 10.101
+      },
+      {
+        "year": 2022,
+        "art_pct": 89.0,
+        "inc_per_1k": 7.885
+      },
+      {
+        "year": 2023,
+        "art_pct": 91.0,
+        "inc_per_1k": 8.064
+      },
+      {
+        "year": 2024,
+        "art_pct": 94.0,
+        "inc_per_1k": 7.49
+      }
+    ],
+    "Botswana": [
+      {
+        "year": 2000,
+        "art_pct": 0.0,
+        "inc_per_1k": 30.661
+      },
+      {
+        "year": 2001,
+        "art_pct": 1.0,
+        "inc_per_1k": 27.544
+      },
+      {
+        "year": 2002,
+        "art_pct": 2.0,
+        "inc_per_1k": 24.438
+      },
+      {
+        "year": 2003,
+        "art_pct": 6.0,
+        "inc_per_1k": 22.222
+      },
+      {
+        "year": 2004,
+        "art_pct": 12.0,
+        "inc_per_1k": 19.893
+      },
+      {
+        "year": 2005,
+        "art_pct": 19.0,
+        "inc_per_1k": 17.668
+      },
+      {
+        "year": 2006,
+        "art_pct": 25.0,
+        "inc_per_1k": 15.958
+      },
+      {
+        "year": 2007,
+        "art_pct": 29.0,
+        "inc_per_1k": 15.17
+      },
+      {
+        "year": 2008,
+        "art_pct": 36.0,
+        "inc_per_1k": 14.244
+      },
+      {
+        "year": 2009,
+        "art_pct": 44.0,
+        "inc_per_1k": 13.479
+      },
+      {
+        "year": 2010,
+        "art_pct": 49.0,
+        "inc_per_1k": 12.903
+      },
+      {
+        "year": 2011,
+        "art_pct": 54.0,
+        "inc_per_1k": 13.001
+      },
+      {
+        "year": 2012,
+        "art_pct": 61.0,
+        "inc_per_1k": 12.196
+      },
+      {
+        "year": 2013,
+        "art_pct": 65.0,
+        "inc_per_1k": 11.157
+      },
+      {
+        "year": 2014,
+        "art_pct": 67.0,
+        "inc_per_1k": 10.636
+      },
+      {
+        "year": 2015,
+        "art_pct": 72.0,
+        "inc_per_1k": 10.034
+      },
+      {
+        "year": 2016,
+        "art_pct": 76.0,
+        "inc_per_1k": 9.069
+      },
+      {
+        "year": 2017,
+        "art_pct": 79.0,
+        "inc_per_1k": 8.094
+      },
+      {
+        "year": 2018,
+        "art_pct": 84.0,
+        "inc_per_1k": 7.114
+      },
+      {
+        "year": 2019,
+        "art_pct": 86.0,
+        "inc_per_1k": 6.146
+      },
+      {
+        "year": 2020,
+        "art_pct": 89.0,
+        "inc_per_1k": 5.463
+      },
+      {
+        "year": 2021,
+        "art_pct": 92.0,
+        "inc_per_1k": 4.384
+      },
+      {
+        "year": 2022,
+        "art_pct": 93.0,
+        "inc_per_1k": 3.606
+      },
+      {
+        "year": 2023,
+        "art_pct": 94.0,
+        "inc_per_1k": 3.273
+      },
+      {
+        "year": 2024,
+        "art_pct": 95.0,
+        "inc_per_1k": 3.057
+      }
+    ],
+    "Zimbabwe": [
+      {
+        "year": 2000,
+        "art_pct": 2.0,
+        "inc_per_1k": 20.024
+      },
+      {
+        "year": 2001,
+        "art_pct": 2.0,
+        "inc_per_1k": 18.423
+      },
+      {
+        "year": 2002,
+        "art_pct": 2.0,
+        "inc_per_1k": 16.763
+      },
+      {
+        "year": 2003,
+        "art_pct": 2.0,
+        "inc_per_1k": 15.333
+      },
+      {
+        "year": 2004,
+        "art_pct": 3.0,
+        "inc_per_1k": 14.536
+      },
+      {
+        "year": 2005,
+        "art_pct": 3.0,
+        "inc_per_1k": 13.63
+      },
+      {
+        "year": 2006,
+        "art_pct": 4.0,
+        "inc_per_1k": 12.884
+      },
+      {
+        "year": 2007,
+        "art_pct": 7.0,
+        "inc_per_1k": 11.92
+      },
+      {
+        "year": 2008,
+        "art_pct": 11.0,
+        "inc_per_1k": 11.176
+      },
+      {
+        "year": 2009,
+        "art_pct": 16.0,
+        "inc_per_1k": 10.593
+      },
+      {
+        "year": 2010,
+        "art_pct": 26.0,
+        "inc_per_1k": 10.126
+      },
+      {
+        "year": 2011,
+        "art_pct": 35.0,
+        "inc_per_1k": 8.036
+      },
+      {
+        "year": 2012,
+        "art_pct": 41.0,
+        "inc_per_1k": 7.556
+      },
+      {
+        "year": 2013,
+        "art_pct": 48.0,
+        "inc_per_1k": 6.675
+      },
+      {
+        "year": 2014,
+        "art_pct": 55.0,
+        "inc_per_1k": 5.687
+      },
+      {
+        "year": 2015,
+        "art_pct": 61.0,
+        "inc_per_1k": 5.127
+      },
+      {
+        "year": 2016,
+        "art_pct": 67.0,
+        "inc_per_1k": 4.712
+      },
+      {
+        "year": 2017,
+        "art_pct": 76.0,
+        "inc_per_1k": 3.621
+      },
+      {
+        "year": 2018,
+        "art_pct": 79.0,
+        "inc_per_1k": 2.748
+      },
+      {
+        "year": 2019,
+        "art_pct": 85.0,
+        "inc_per_1k": 2.311
+      },
+      {
+        "year": 2020,
+        "art_pct": 88.0,
+        "inc_per_1k": 1.87
+      },
+      {
+        "year": 2021,
+        "art_pct": 89.0,
+        "inc_per_1k": 2.184
+      },
+      {
+        "year": 2022,
+        "art_pct": 93.0,
+        "inc_per_1k": 1.631
+      },
+      {
+        "year": 2023,
+        "art_pct": 94.0,
+        "inc_per_1k": 1.473
+      },
+      {
+        "year": 2024,
+        "art_pct": 95.0,
+        "inc_per_1k": 1.438
+      }
+    ],
+    "Malawi": [
+      {
+        "year": 2000,
+        "art_pct": 0.0,
+        "inc_per_1k": 15.25
+      },
+      {
+        "year": 2001,
+        "art_pct": 0.0,
+        "inc_per_1k": 13.816
+      },
+      {
+        "year": 2002,
+        "art_pct": 0.0,
+        "inc_per_1k": 12.503
+      },
+      {
+        "year": 2003,
+        "art_pct": 0.0,
+        "inc_per_1k": 11.473
+      },
+      {
+        "year": 2004,
+        "art_pct": 1.0,
+        "inc_per_1k": 10.553
+      },
+      {
+        "year": 2005,
+        "art_pct": 3.0,
+        "inc_per_1k": 9.629
+      },
+      {
+        "year": 2006,
+        "art_pct": 6.0,
+        "inc_per_1k": 8.812
+      },
+      {
+        "year": 2007,
+        "art_pct": 11.0,
+        "inc_per_1k": 8.082
+      },
+      {
+        "year": 2008,
+        "art_pct": 17.0,
+        "inc_per_1k": 7.932
+      },
+      {
+        "year": 2009,
+        "art_pct": 22.0,
+        "inc_per_1k": 6.888
+      },
+      {
+        "year": 2010,
+        "art_pct": 27.0,
+        "inc_per_1k": 6.67
+      },
+      {
+        "year": 2011,
+        "art_pct": 34.0,
+        "inc_per_1k": 6.439
+      },
+      {
+        "year": 2012,
+        "art_pct": 42.0,
+        "inc_per_1k": 5.968
+      },
+      {
+        "year": 2013,
+        "art_pct": 48.0,
+        "inc_per_1k": 5.527
+      },
+      {
+        "year": 2014,
+        "art_pct": 54.0,
+        "inc_per_1k": 5.036
+      },
+      {
+        "year": 2015,
+        "art_pct": 59.0,
+        "inc_per_1k": 4.47
+      },
+      {
+        "year": 2016,
+        "art_pct": 67.0,
+        "inc_per_1k": 3.896
+      },
+      {
+        "year": 2017,
+        "art_pct": 74.0,
+        "inc_per_1k": 3.177
+      },
+      {
+        "year": 2018,
+        "art_pct": 80.0,
+        "inc_per_1k": 2.559
+      },
+      {
+        "year": 2019,
+        "art_pct": 81.0,
+        "inc_per_1k": 2.097
+      },
+      {
+        "year": 2020,
+        "art_pct": 85.0,
+        "inc_per_1k": 1.786
+      },
+      {
+        "year": 2021,
+        "art_pct": 87.0,
+        "inc_per_1k": 1.437
+      },
+      {
+        "year": 2022,
+        "art_pct": 88.0,
+        "inc_per_1k": 1.218
+      },
+      {
+        "year": 2023,
+        "art_pct": 90.0,
+        "inc_per_1k": 1.028
+      },
+      {
+        "year": 2024,
+        "art_pct": 90.0,
+        "inc_per_1k": 0.915
+      }
+    ],
+    "Kenya": [
+      {
+        "year": 2000,
+        "art_pct": 0.0,
+        "inc_per_1k": 6.003
+      },
+      {
+        "year": 2001,
+        "art_pct": 0.0,
+        "inc_per_1k": 5.405
+      },
+      {
+        "year": 2002,
+        "art_pct": 0.0,
+        "inc_per_1k": 4.876
+      },
+      {
+        "year": 2003,
+        "art_pct": 0.0,
+        "inc_per_1k": 4.491
+      },
+      {
+        "year": 2004,
+        "art_pct": 2.0,
+        "inc_per_1k": 4.125
+      },
+      {
+        "year": 2005,
+        "art_pct": 4.0,
+        "inc_per_1k": 3.837
+      },
+      {
+        "year": 2006,
+        "art_pct": 9.0,
+        "inc_per_1k": 3.551
+      },
+      {
+        "year": 2007,
+        "art_pct": 13.0,
+        "inc_per_1k": 3.287
+      },
+      {
+        "year": 2008,
+        "art_pct": 18.0,
+        "inc_per_1k": 3.07
+      },
+      {
+        "year": 2009,
+        "art_pct": 24.0,
+        "inc_per_1k": 2.836
+      },
+      {
+        "year": 2010,
+        "art_pct": 31.0,
+        "inc_per_1k": 2.586
+      },
+      {
+        "year": 2011,
+        "art_pct": 38.0,
+        "inc_per_1k": 2.309
+      },
+      {
+        "year": 2012,
+        "art_pct": 43.0,
+        "inc_per_1k": 2.034
+      },
+      {
+        "year": 2013,
+        "art_pct": 47.0,
+        "inc_per_1k": 1.813
+      },
+      {
+        "year": 2014,
+        "art_pct": 54.0,
+        "inc_per_1k": 1.593
+      },
+      {
+        "year": 2015,
+        "art_pct": 65.0,
+        "inc_per_1k": 1.372
+      },
+      {
+        "year": 2016,
+        "art_pct": 74.0,
+        "inc_per_1k": 1.14
+      },
+      {
+        "year": 2017,
+        "art_pct": 81.0,
+        "inc_per_1k": 0.956
+      },
+      {
+        "year": 2018,
+        "art_pct": 80.0,
+        "inc_per_1k": 0.828
+      },
+      {
+        "year": 2019,
+        "art_pct": 78.0,
+        "inc_per_1k": 0.787
+      },
+      {
+        "year": 2020,
+        "art_pct": 78.0,
+        "inc_per_1k": 0.739
+      },
+      {
+        "year": 2021,
+        "art_pct": 84.0,
+        "inc_per_1k": 0.691
+      },
+      {
+        "year": 2022,
+        "art_pct": 85.0,
+        "inc_per_1k": 0.658
+      },
+      {
+        "year": 2023,
+        "art_pct": 86.0,
+        "inc_per_1k": 0.562
+      },
+      {
+        "year": 2024,
+        "art_pct": 87.0,
+        "inc_per_1k": 0.526
+      }
+    ]
+  },
+  "test4_theoretical_benchmarks": {
+    "cascade_targets": [
+      {
+        "target": "90-90-90",
+        "stage_pct": 90.0,
+        "net_suppression_pct": 72.9,
+        "max_eliminable_R0_UU": 3.69
+      },
+      {
+        "target": "95-95-95",
+        "stage_pct": 95.0,
+        "net_suppression_pct": 85.7375,
+        "max_eliminable_R0_UU": 7.0114
+      },
+      {
+        "target": "98-98-98",
+        "stage_pct": 98.0,
+        "net_suppression_pct": 94.1192,
+        "max_eliminable_R0_UU": 17.004
+      }
+    ],
+    "anderson_may_inflation": [
+      {
+        "cv2": 0.0,
+        "R0_het_at_R0hom_2": 2.0,
+        "V_crit_UU_pct": 50.0
+      },
+      {
+        "cv2": 0.5,
+        "R0_het_at_R0hom_2": 3.0,
+        "V_crit_UU_pct": 66.67
+      },
+      {
+        "cv2": 1.0,
+        "R0_het_at_R0hom_2": 4.0,
+        "V_crit_UU_pct": 75.0
+      },
+      {
+        "cv2": 2.0,
+        "R0_het_at_R0hom_2": 6.0,
+        "V_crit_UU_pct": 83.33
+      },
+      {
+        "cv2": 3.0,
+        "R0_het_at_R0hom_2": 8.0,
+        "V_crit_UU_pct": 87.5
+      },
+      {
+        "cv2": 5.0,
+        "R0_het_at_R0hom_2": 12.0,
+        "V_crit_UU_pct": 91.67
+      }
+    ]
+  }
+}
